@@ -1,0 +1,16 @@
+- term: Gram matrix
+  pattern: "Gram matri(?:x|ces)"
+  definition: Given vectors $v_1, \dots, v_n$ in an inner product space, the $n \times n$ matrix whose $(i,j)$-entry is the inner product $v_i \cdot v_j$. Its determinant is the squared volume of the parallelepiped they span.
+  anchor: l-rh2-hadamard-toy
+- term: Hadamard's inequality
+  pattern: "Hadamard(?:'s)? inequality"
+  definition: The bound $\det G \le \prod_i \lvert v_i \rvert^2$ saying that a parallelepiped cannot have greater volume than a rectangular box with the same edge lengths.
+  anchor: l-rh2-hadamard-toy
+- term: covolume
+  pattern: "covolumes?"
+  definition: A bound $\covol$ for the logarithm of the Gram determinant of a family of untwisted lifted automorphic forms, measured at every complex conjugate of the coefficient field.
+  anchor: eq-rh2-lattice-balance
+- term: denominator index
+  pattern: "(?:denominator )?index"
+  definition: The logarithmic cost $\idx$ of multiplying a family of lifted forms by integral matrices (with small $\ell$-adic determinant valuations) so that all vectors become integral at every prime $\ell$.
+  anchor: eq-rh2-lattice-balance

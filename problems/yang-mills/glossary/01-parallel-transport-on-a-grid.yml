@@ -1,0 +1,29 @@
+- term: gauge group
+  pattern: 'gauge groups?'
+  definition: 'The compact simple group G of matrices from which the turning rules on the edges are taken, for example SU(2) or SU(3).'
+  anchor: d-pt-group
+
+- term: Lie algebra
+  pattern: 'Lie algebras?'
+  definition: 'The vector space of matrices X for which exp(tX) stays in the group for all real t. For a group of unitary matrices these X are anti-Hermitian.'
+  anchor: d-pt-group
+
+- term: holonomy
+  pattern: 'holonom(?:y|ies)'
+  definition: 'The product of the group elements along a closed path, which is the total turn an arrow picks up on a round trip.'
+  anchor: d-pt-holonomy
+
+- term: gauge transformation
+  pattern: 'gauge transformations?'
+  definition: 'A change of the local frame at every point. It changes the written form of the field and leaves every physical quantity unchanged.'
+  anchor: p-pt-covariance
+
+- term: connection
+  pattern: '(?<!in )connections?(?! between)'
+  definition: 'A rule for carrying vectors from point to point. In the continuum it is a field A with values in the Lie algebra.'
+  anchor: d-pt-connection
+
+- term: Yang-Mills action
+  pattern: 'Yang-Mills action'
+  definition: 'The integral of the squared size of the curvature over space-time, divided by twice the square of the coupling.'
+  anchor: d-pt-action

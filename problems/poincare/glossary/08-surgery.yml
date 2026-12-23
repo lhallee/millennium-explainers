@@ -1,0 +1,21 @@
+# Terms first defined in chapter 8.
+
+- term: horn
+  pattern: "(capped |double )?(\\$\\\\varepsilon\\$-)?horns?"
+  definition: A tube of two-spheres that starts at moderate curvature and narrows to radius zero at its other end, where curvature is infinite.
+  anchor: d-su-horn
+
+- term: surgery scale
+  pattern: "surgery scale"
+  definition: The length h that sets the size of the two-spheres along which a Ricci flow is cut. It is far smaller than the scale at which necks begin to form.
+  anchor: eq-su-scales
+
+- term: standard solution
+  pattern: "standard solution"
+  definition: The Ricci flow that starts from a round half-cylinder closed by a smooth cap. It lasts for unit time and serves as the model for a freshly glued cap.
+  anchor: t-su-standard
+
+- term: Ricci flow with surgery
+  pattern: "(Ricci )?flow with surgery"
+  definition: A Ricci flow that is stopped at each singular time, cut along thin round necks, closed with caps, and started again.
+  anchor: d-su-surgery

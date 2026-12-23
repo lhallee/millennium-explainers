@@ -1,0 +1,42 @@
+id: navier-stokes
+title: Navier-Stokes Existence and Smoothness
+subtitle: Two routes to breakdown, one with a force and one without
+lede: >-
+  Can a smooth, finite-energy flow of a viscous fluid in three dimensions break down in finite time? In 2026 two
+  papers answered yes to two different versions of the question. The first pushes the fluid with a smooth force
+  and makes a vortex collapse, which gives statements (C) and (D) of the Clay problem and has a complete Lean
+  proof. The second uses no force at all. It claims to refute (A) and (B) themselves, by finding a pattern that
+  repeats at ever smaller scales and showing that a real flow can follow it. What Lean proves there is an
+  implication, and the computer certificate that feeds it has not been released in the sources read here. This
+  page explains both mechanisms, keeps the two claims apart, and says what has been checked for each.
+sources:
+  - key: clay-navier-stokes
+    read: 2026-12-22
+  - key: openai-ns-2026
+    read: 2026-12-22
+  - key: openai-euler-2026
+    read: 2026-12-22
+  - key: openai-lean
+    read: 2026-12-22
+  - key: alpoge-buckmaster-2026
+    read: 2026-12-22
+  - key: alpoge-buckmaster-lean
+    read: 2026-12-22
+parts:
+  - The equations and Clay's four alternatives
+  - Scaling, supercriticality, and unforced Euler
+  - "Route one: breakdown with a smooth force"
+  - "Route two: blow-up without a force, and the road to acceptance"
+chapters:
+  - 01-the-equations
+  - 02-vorticity-and-stretching
+  - 03-energy-and-enstrophy
+  - 04-clays-four-alternatives
+  - 05-scaling-and-supercriticality
+  - 06-self-similar-blow-up
+  - 07-unforced-euler
+  - 08-the-force-is-the-residual
+  - 09-pulses-and-a-smooth-force
+  - 10-from-profile-to-blow-up
+  - 11-the-certificate
+  - 12-two-routes-and-the-record

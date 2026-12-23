@@ -1,0 +1,19 @@
+- term: certificate
+  pattern: "[Cc]ertificates?"
+  definition: 'An approximate profile with explicit constants and a finite list of inequalities that, once verified, prove that a true profile lies nearby.'
+  anchor: d-cert-certificate
+
+- term: coercive estimate
+  pattern: "[Cc]oercive (?:estimate|bounds?)"
+  definition: 'A bound of every perturbation by the right side of its linearized equation. It says that the equation resists change by a definite amount.'
+  anchor: eq-cert-coercive
+
+- term: interval arithmetic
+  pattern: "[Ii]nterval arithmetic"
+  definition: 'Computation with intervals that are guaranteed to contain the true numbers, with every rounding made outward.'
+  anchor: cert-interval
+
+- term: hash
+  pattern: "SHA-256 hash|[Tt]he hash|printed hash"
+  definition: 'A short fingerprint of a file. Two different files practically never share one, so a printed hash fixes which file is meant.'
+  anchor: cert-release

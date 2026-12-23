@@ -1,0 +1,19 @@
+- term: residual
+  pattern: "residuals?"
+  definition: 'What the Navier-Stokes equation leaves over for a chosen velocity and pressure, $\partial_tu+(u\cdot\nabla)u-\Delta u+\nabla p$. A forced flow has residual equal to its force.'
+  anchor: res-definition
+
+- term: heat exterior
+  pattern: "heat exterior"
+  definition: 'The outer region of the forced vortex of route one, where the fluid only turns and the swirl solves a heat equation, so that no force is needed.'
+  anchor: res-regions
+
+- term: stress
+  pattern: "stress(?:es)?"
+  definition: 'A flux of momentum. Here $T_{r\theta}$ and $T_{rz}$ are the fluxes of azimuthal and axial momentum through cylinders around the axis.'
+  anchor: res-stress
+
+- term: flat
+  pattern: "flat residual|already flat"
+  definition: 'Smaller than every power of the distance scale $q$ to the singular point, together with all derivatives in space and time.'
+  anchor: t-res-local

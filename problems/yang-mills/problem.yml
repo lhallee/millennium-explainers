@@ -1,0 +1,45 @@
+id: yang-mills
+title: Yang-Mills Existence and Mass Gap
+subtitle: Existence proved, mass gap open
+lede: >-
+  This prize problem has two halves, and as of December 2026 one of them has a proof. **Existence** asks for a
+  genuine four-dimensional quantum theory of the Yang-Mills field. In October 2026 OpenAI submitted a
+  machine-checked construction, and the Yang-Mills group that examined it judged that it proves a relativistic
+  quantum field theory satisfying the Wightman axioms can be built as a scaling limit of Wilson's lattice gauge
+  theory, for every compact simple gauge group [@ymg-assessment-1, p. 1]. The **mass gap** asks why the lightest
+  excitation of that theory has strictly positive energy, $\Delta > 0$. Nobody has proved it. The infinite-volume
+  limit is not known to be unique either, and confinement is untouched. This page explains what was built, how it
+  was checked, and exactly where the proof stops.
+sources:
+  - key: jaffe-witten
+    read: 2026-12-22
+  - key: ymg-assessment-1
+    read: 2026-12-22
+  - key: ymg-checks
+    read: 2026-12-22
+  - key: ymg-assessment-nov
+    read: 2026-12-22
+  - key: sussman-alpoge-repo
+    read: 2026-12-22
+  - key: sussman-alpoge-ym4
+    read: 2026-12-22
+  - key: sussman-alpoge-rp1
+    read: 2026-12-22
+parts:
+  - Non-abelian gauge theory and the axioms
+  - "The lattice, asymptotic freedom, and Balaban's wall"
+  - The 2026 existence proof and its verification
+  - "The open half: uniqueness and the mass gap"
+chapters:
+  - 01-parallel-transport-on-a-grid
+  - 02-from-path-integral-to-axioms
+  - 03-what-the-prize-asks
+  - 04-wilsons-lattice
+  - 05-asymptotic-freedom
+  - 06-balabans-wall
+  - 07-the-limit-in-a-fixed-box
+  - 08-infinite-volume-and-its-phases
+  - 09-is-it-yang-mills
+  - 10-rotations-from-mirrors
+  - 11-the-mass-gap
+  - 12-what-would-close-the-prize

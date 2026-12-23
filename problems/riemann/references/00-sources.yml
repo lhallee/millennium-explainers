@@ -27,3 +27,23 @@ grh-lean:
   year: 2026
   where: "Repository lsernau/grh-lean, commit 72fead1 of 2026-11-25, readable edition grh and compact edition grh-compact, Lean 4.35.0, read 2026-11-26"
   url: https://github.com/lsernau/grh-lean
+
+zhou-2026:
+  authors: Zhou Ziheng, Demetri Terzopoulos, and Ying Nian Wu
+  title: "Preserving Human Understanding by Compressing for the Reader: A Case Study on the Lean Proof of the Riemann Hypothesis"
+  year: 2026
+  where: "arXiv:2612.13303, version 2 of 2026-12-16, 39 pages, read 2026-12-22"
+  url: https://arxiv.org/abs/2612.13303
+
+rubinstein-2026:
+  authors: Claude Fable 5.2, Codex Astra 6.2, and Gemini Carbon, at the behest of Michael O. Rubinstein
+  title: "The Alpöge-Claude proof of the Riemann hypothesis explained for the Riemann zeta function"
+  year: 2026
+  where: "Working draft of 2026-11-21, 164 pages, read in part 2026-12-22"
+
+holtz-2026:
+  authors: O. Holtz
+  title: The Riemann Hypothesis for humans
+  year: 2026
+  where: "arXiv:2612.03144, 6 pages, dated 2026-11-30, cited here through zhou-2026"
+  url: https://arxiv.org/abs/2612.03144

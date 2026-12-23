@@ -1,0 +1,9 @@
+- term: route one
+  pattern: "[Rr]oute one"
+  definition: 'Our name for the forced construction released by OpenAI, which chooses the flow and solves for a smooth force.'
+  anchor: rec-side-by-side
+
+- term: route two
+  pattern: "[Rr]oute two"
+  definition: 'Our name for the unforced construction of Alpöge and Buckmaster, which fixes the force at zero and solves for the flow, given a certificate.'
+  anchor: rec-side-by-side

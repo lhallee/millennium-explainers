@@ -1,0 +1,20 @@
+- term: "torsor"
+  pattern: "[Tt]orsors?"
+  definition: "A twisted copy of an elliptic curve without a chosen origin. It is trivial when it has a rational point."
+  anchor: d-ss-torsor
+- term: "Selmer group"
+  pattern: "Selmer groups?"
+  definition: "The finite, computable group of classes for division by m that have a point over the real numbers and over every p-adic field."
+  anchor: d-ss-selmer
+- term: "Selmer corank"
+  pattern: "Selmer coranks?"
+  definition: "The number of full directions in the union of the Selmer groups for all powers of a prime."
+  anchor: d-ss-corank
+- term: "Tate-Shafarevich group"
+  pattern: "Tate-Shafarevich groups?"
+  definition: "The group Sha of torsors that have points everywhere locally. Its nonzero elements have no rational point."
+  anchor: d-ss-sha
+- term: "local conditions"
+  pattern: "[Ll]ocal conditions?"
+  definition: "The requirement that a torsor has a point over the real numbers and over each p-adic field."
+  anchor: d-ss-selmer

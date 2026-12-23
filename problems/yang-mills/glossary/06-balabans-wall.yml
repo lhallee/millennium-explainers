@@ -1,0 +1,39 @@
+- term: renormalization group
+  pattern: 'renormalization[- ]group'
+  definition: 'The method of integrating over the shortest fluctuations first and describing the rest by a new action on a coarser scale, step after step.'
+  anchor: bw-blocking
+
+- term: block averaging
+  pattern: 'block[- ]averag(?:ing|es?)'
+  definition: 'The map that replaces the field near a block of sites by one value per coarse edge, built so that it respects gauge transformations.'
+  anchor: d-bw-blocking
+
+- term: marginal term
+  pattern: 'marginal'
+  definition: 'A term in the action whose coefficient keeps its size under one renormalization step to leading order. In four dimensions this is the squared curvature.'
+  anchor: bw-blocking
+
+- term: irrelevant term
+  pattern: 'irrelevant'
+  definition: 'A term in the action whose coefficient shrinks by a fixed factor at each renormalization step.'
+  anchor: bw-blocking
+
+- term: gauge fixing
+  pattern: 'gauge[- ]fixing'
+  definition: 'The choice of one representative from each family of gauge-equivalent fields.'
+  anchor: l-bw-tree
+
+- term: gauge copies
+  pattern: 'gauge cop(?:y|ies)'
+  definition: 'Different fields on one gauge orbit that satisfy the same gauge condition.'
+  anchor: bw-gauge
+
+- term: large field
+  pattern: 'large[- ]fields?'
+  definition: 'A region where the holonomies of plaquettes are far from the identity, so that expansions around a calm field are not available.'
+  anchor: t-bw-count
+
+- term: ultraviolet stability
+  pattern: 'ultraviolet stab(?:ility|le)'
+  definition: 'Upper and lower bounds on the partition function in a fixed box that do not depend on the lattice spacing, after the vacuum energy is removed.'
+  anchor: d-bw-stability

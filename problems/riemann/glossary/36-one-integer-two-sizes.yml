@@ -1,0 +1,14 @@
+- term: "binomial coefficient"
+  pattern: "binomial coefficients?"
+  definition: "The number of ways to choose k things out of n. The central one, with n things out of 2n, is divisible by every prime between n and 2n."
+  anchor: t-rh2-chebyshev
+
+- term: "Gram determinant"
+  pattern: "Gram determinants?"
+  definition: "The determinant of the table of inner products of a family of vectors. It is 0 exactly when the family is linearly dependent."
+  anchor: ots-wishes
+
+- term: "teeth"
+  pattern: "teeth"
+  definition: "The gaps between n/r and its integer part. Summed over prime powers they are as large as the linear term of the count."
+  anchor: ots-defects

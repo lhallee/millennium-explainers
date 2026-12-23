@@ -1,0 +1,34 @@
+- term: closed manifold
+  pattern: "closed manifolds?|closed (simply connected )?3-manifolds?"
+  definition: A space that looks like ordinary flat space near every point, is compact, and has no boundary. The sphere is one. The plane and the disk are not.
+  anchor: d-sl-manifold
+
+- term: diffeomorphism
+  pattern: "diffeomorphisms?|diffeomorphic"
+  definition: A smooth one-to-one correspondence between smooth manifolds whose inverse is also smooth. Diffeomorphic manifolds are the same as smooth spaces.
+  anchor: d-sl-diffeomorphism
+
+- term: homeomorphism
+  pattern: "homeomorphisms?|homeomorphic"
+  definition: A continuous one-to-one correspondence with a continuous inverse. It preserves the topology of a space but not necessarily its smooth structure.
+  anchor: d-sl-diffeomorphism
+
+- term: genus
+  pattern: "genus"
+  definition: The number of handles of a closed oriented surface. The sphere has genus 0 and the torus has genus 1.
+  anchor: t-sl-classification
+
+- term: Euler characteristic
+  pattern: "Euler characteristics?"
+  definition: Vertices minus edges plus faces in any triangulation of a surface. For a closed oriented surface it equals 2 minus twice the genus.
+  anchor: t-sl-classification
+
+- term: fundamental group
+  pattern: "fundamental groups?"
+  definition: The group of loops at a base point, where two loops count as equal when one can be deformed into the other. The product runs through one loop and then the other.
+  anchor: d-sl-fundamental-group
+
+- term: simply connected
+  pattern: "simply connected"
+  definition: A connected space in which every loop can be deformed to a point, so that its fundamental group is trivial.
+  anchor: d-sl-simply-connected

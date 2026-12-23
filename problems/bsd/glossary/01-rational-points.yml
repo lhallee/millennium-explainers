@@ -1,0 +1,16 @@
+- term: "elliptic curve"
+  pattern: "[Ee]lliptic curves?"
+  definition: "A smooth cubic curve y^2 = x^3 + Ax + B together with a point O at infinity."
+  anchor: d-rp-curve
+- term: "torsion point"
+  pattern: "[Tt]orsion points?"
+  definition: "A point P with nP = O for some positive integer n."
+  anchor: d-rp-torsion
+- term: "Mordell-Weil theorem"
+  pattern: "Mordell-Weil theorem"
+  definition: "The rational points of an elliptic curve form a finitely generated group."
+  anchor: t-rp-mordell
+- term: "canonical height"
+  pattern: "[Cc]anonical heights?"
+  definition: "A quadratic measure of the arithmetic size of a point. It is zero exactly for torsion points."
+  anchor: d-rp-height

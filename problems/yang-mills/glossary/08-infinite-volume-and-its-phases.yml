@@ -1,0 +1,29 @@
+- term: equicontinuous
+  pattern: 'equicontinuous|equicontinuity'
+  definition: 'Said of a family of functions that share one bound on how fast they can vary.'
+  anchor: iv-bounds
+
+- term: Arzela-Ascoli theorem
+  pattern: 'Arzela-Ascoli(?: theorem)?'
+  definition: 'The theorem that a bounded and equicontinuous sequence of functions on a compact set has a uniformly convergent subsequence.'
+  anchor: t-iv-subsequence
+
+- term: phase
+  pattern: 'phases?'
+  definition: 'One component of the infinite-volume limit, in which distant measurements are independent and the vacuum is unique.'
+  anchor: t-iv-phases
+
+- term: mixture
+  pattern: 'mixtures?'
+  definition: 'A probability average of several phases.'
+  anchor: iv-phases
+
+- term: Ward identity
+  pattern: 'Ward identit(?:y|ies)'
+  definition: 'An exact relation between correlations that expresses the conservation of a current.'
+  anchor: eq-iv-ward
+
+- term: stress tensor
+  pattern: 'stress tensors?'
+  definition: 'The local field that measures the density and flow of energy and momentum.'
+  anchor: iv-rotations

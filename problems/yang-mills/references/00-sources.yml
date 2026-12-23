@@ -1,0 +1,204 @@
+# The page's primary sources. Owned by the main session. Any chapter file that repeats one of these keys must
+# repeat the entry exactly. Every entry was checked against a document in sources/yang-mills/ on 2026-12-22:
+# the reference list of the official problem statement, the bibliography of the YM4 assembly overview, or the
+# document itself. The two OpenAI releases are cited as the Yang-Mills group describes them.
+
+# The problem
+jaffe-witten:
+  authors: A. Jaffe and E. Witten
+  title: Quantum Yang-Mills Theory
+  year: 2000
+  where: "Official problem statement, Clay Mathematics Institute; also in The Millennium Prize Problems, J. Carlson, A. Jaffe, and A. Wiles, eds., AMS and CMI, 2006"
+  url: https://www.claymath.org/millennium/yang-mills-the-maths-gap/
+
+yang-mills-1954:
+  authors: C. N. Yang and R. L. Mills
+  title: Conservation of isotopic spin and isotopic gauge invariance
+  year: 1954
+  where: Phys. Rev. 96, 191-195
+
+# Axioms
+streater-wightman:
+  authors: R. Streater and A. Wightman
+  title: PCT, Spin and Statistics, and All That
+  year: 1964
+  where: W. A. Benjamin, New York
+
+osterwalder-schrader-1973:
+  authors: K. Osterwalder and R. Schrader
+  title: "Axioms for Euclidean Green's functions"
+  year: 1973
+  where: Comm. Math. Phys. 31, 83-112
+
+osterwalder-schrader-1975:
+  authors: K. Osterwalder and R. Schrader
+  title: "Axioms for Euclidean Green's functions II"
+  year: 1975
+  where: Comm. Math. Phys. 42, 281-305
+
+# The lattice and asymptotic freedom
+wilson-1974:
+  authors: K. G. Wilson
+  title: Confinement of quarks
+  year: 1974
+  where: Phys. Rev. D 10, 2445-2459
+  url: https://doi.org/10.1103/PhysRevD.10.2445
+
+osterwalder-seiler-1978:
+  authors: K. Osterwalder and E. Seiler
+  title: Gauge theories on the lattice
+  year: 1978
+  where: Ann. Phys. 110, 440-471
+
+gross-wilczek-1973:
+  authors: D. J. Gross and F. Wilczek
+  title: Ultraviolet behavior of non-abelian gauge theories
+  year: 1973
+  where: Phys. Rev. Lett. 30, 1343-1346
+
+politzer-1973:
+  authors: H. D. Politzer
+  title: "Reliable perturbative results for strong interactions?"
+  year: 1973
+  where: Phys. Rev. Lett. 30, 1346-1349
+
+# Balaban's program
+balaban-1984a:
+  authors: T. Balaban
+  title: Propagators and renormalization transformations for lattice gauge theories. I
+  year: 1984
+  where: Comm. Math. Phys. 95, 17-40
+  url: https://doi.org/10.1007/BF01215753
+
+balaban-1984b:
+  authors: T. Balaban
+  title: Propagators and renormalization transformations for lattice gauge theories. II
+  year: 1984
+  where: Comm. Math. Phys. 96, 223-250
+  url: https://doi.org/10.1007/BF01240221
+
+balaban-1985a:
+  authors: T. Balaban
+  title: Averaging operations for lattice gauge theories
+  year: 1985
+  where: Comm. Math. Phys. 98, 17-51
+  url: https://doi.org/10.1007/BF01211042
+
+balaban-1985b:
+  authors: T. Balaban
+  title: Spaces of regular gauge field configurations on a lattice and gauge fixing conditions
+  year: 1985
+  where: Comm. Math. Phys. 99, 75-102
+  url: https://doi.org/10.1007/BF01466594
+
+balaban-1985c:
+  authors: T. Balaban
+  title: Propagators for lattice gauge theories in a background field
+  year: 1985
+  where: Comm. Math. Phys. 99, 389-434
+  url: https://doi.org/10.1007/BF01240355
+
+balaban-1985d:
+  authors: T. Balaban
+  title: Ultraviolet stability of three-dimensional lattice pure gauge field theories
+  year: 1985
+  where: Comm. Math. Phys. 102, 255-275
+
+balaban-1985e:
+  authors: T. Balaban
+  title: The variational problem and background fields in renormalization group method for lattice gauge theories
+  year: 1985
+  where: Comm. Math. Phys. 102, 277-309
+  url: https://doi.org/10.1007/BF01229381
+
+balaban-1987:
+  authors: T. Balaban
+  title: "Renormalization group approach to lattice gauge field theories. I. Generation of effective actions in a small field approximation and a coupling constant renormalization in four dimensions"
+  year: 1987
+  where: Comm. Math. Phys. 109, 249-301
+  url: https://doi.org/10.1007/BF01215223
+
+balaban-1988a:
+  authors: T. Balaban
+  title: "Renormalization group approach to lattice gauge field theories. II. Cluster expansions"
+  year: 1988
+  where: Comm. Math. Phys. 116, 1-22
+  url: https://doi.org/10.1007/BF01239022
+
+balaban-1988b:
+  authors: T. Balaban
+  title: Convergent renormalization expansions for lattice gauge theories
+  year: 1988
+  where: Comm. Math. Phys. 119, 243-285
+  url: https://doi.org/10.1007/BF01217741
+
+balaban-1989a:
+  authors: T. Balaban
+  title: "Large field renormalization. I. The basic step of the R operation"
+  year: 1989
+  where: Comm. Math. Phys. 122, 175-202
+  url: https://doi.org/10.1007/BF01257412
+
+balaban-1989b:
+  authors: T. Balaban
+  title: "Large field renormalization. II. Localization, exponentiation, and bounds for the R operation"
+  year: 1989
+  where: Comm. Math. Phys. 122, 355-392
+  url: https://doi.org/10.1007/BF01238433
+
+# The 2026 submissions and their assessments
+openai-ym-oct:
+  authors: OpenAI
+  title: Lean construction of four-dimensional Yang-Mills theory, first submission
+  year: 2026
+  where: "Received by the Yang-Mills group on 2026-10-27, archived under the date 2026-10-28, Lean 4.32.0"
+  url: https://github.com/yang-mills-group/OpenAI-YM-20261028
+
+openai-ym-nov:
+  authors: OpenAI
+  title: Lean construction of four-dimensional Yang-Mills theory, second submission
+  year: 2026
+  where: Submission of 2026-11-04
+  url: https://github.com/yang-mills-group/OpenAI-YM-20261104
+
+ymg-assessment-1:
+  authors: Yang-Mills group
+  title: Validation of the OpenAI Yang-Mills construction
+  year: 2026
+  where: "Release of 2026-11-10, 35 pages, prepared by M. R. Douglas, A. Jaffe, R. Nissim, and F. Rajasekaran, and approved by the group"
+  url: https://github.com/yang-mills-group/YM
+
+ymg-checks:
+  authors: Yang-Mills group
+  title: What the formal checks cover
+  year: 2026
+  where: "Repository yang-mills-group/YM, submissions/openai-20261028/docs/checks.md"
+  url: https://github.com/yang-mills-group/YM
+
+ymg-assessment-nov:
+  authors: Yang-Mills group
+  title: "OpenAI Yang-Mills: November assessment"
+  year: 2026
+  where: One page, 2026-11-25, on the submission of 2026-11-04
+  url: https://github.com/yang-mills-group/submissions/blob/main/docs/assessments/november-4-assessment.pdf
+
+sussman-alpoge-repo:
+  authors: E. Sussman and L. Alpöge
+  title: Yang-Mills LLM experiment
+  year: 2026
+  where: "Repository README; its authors describe the content as work in progress, tentative, and pending verification"
+  url: https://github.com/ethanwsussman/Yang--Mills-LLM-experiment
+
+sussman-alpoge-ym4:
+  authors: E. Sussman and L. Alpöge
+  title: "YM4 assembly outline: a scalar action-density theory for four-dimensional SU(2)"
+  year: 2026
+  where: "24 pages, mapping a 1,394-page source frozen on 2026-11-07; six of its fifteen boxes are marked not closed"
+  url: https://github.com/ethanwsussman/Yang--Mills-LLM-experiment
+
+sussman-alpoge-rp1:
+  authors: E. Sussman, with Astra
+  title: Rotation invariance from lattice symmetry and reflection positivity
+  year: 2026
+  where: "Manuscript RPM1 in the Yang-Mills LLM experiment repository, described there as half-written by Sussman and completed by Astra"
+  url: https://github.com/ethanwsussman/Yang--Mills-LLM-experiment

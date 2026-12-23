@@ -1,0 +1,8 @@
+- term: "Lean"
+  pattern: "Lean"
+  definition: "A programming language and proof checker. A small kernel accepts a proof only if every step follows from the axioms."
+  anchor: vf-lean
+- term: "Comparator statement"
+  pattern: "Comparator (?:statement|challenge|row)s?"
+  definition: "A short file that states a theorem in trusted terms, against which a large Lean proof is compared by machine."
+  anchor: d-vf-comparator

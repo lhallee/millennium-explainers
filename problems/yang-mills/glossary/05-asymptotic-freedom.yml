@@ -1,0 +1,24 @@
+- term: running coupling
+  pattern: 'running[- ]couplings?'
+  definition: 'The strength of the interaction as a function of the distance at which it is measured.'
+  anchor: d-af-running
+
+- term: asymptotic freedom
+  pattern: 'asymptotic(?:ally)? free(?:dom)?'
+  definition: 'The property that the coupling tends to zero at short distance.'
+  anchor: eq-af-one-loop
+
+- term: one-loop
+  pattern: 'one-loop'
+  definition: 'The first quantum correction in the weak-coupling expansion, given by diagrams with one closed loop.'
+  anchor: eq-af-one-loop
+
+- term: antiscreening
+  pattern: 'antiscreening'
+  definition: 'The spreading out of a charge by the self-interacting field, which makes the coupling weaker at short distance. It is a picture for the sign of the one-loop law.'
+  anchor: af-qed
+
+- term: ultraviolet limit
+  pattern: 'ultraviolet limits?'
+  definition: 'The limit in which the lattice spacing goes to zero at fixed volume, with the bare coupling tuned along the way.'
+  anchor: af-tuning

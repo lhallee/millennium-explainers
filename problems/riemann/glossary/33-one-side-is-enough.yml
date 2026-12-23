@@ -1,0 +1,14 @@
+- term: "ramp count"
+  pattern: "ramp counts?"
+  definition: "The sum S(x) of Lambda(n) (x/n - 1) over n up to x. Each prime power contributes a ramp that starts at 0 in place of a jump."
+  anchor: d-rh2-ramp-count
+
+- term: "Landau's lemma"
+  pattern: "Landau's lemma"
+  definition: "If a function is nonnegative for all large x, its transform has a singularity at the real point of its abscissa of convergence."
+  anchor: t-rh2-landau
+
+- term: "abscissa of convergence"
+  pattern: "abscissa of convergence"
+  definition: "The real number to the right of which an integral transform converges and to the left of which it does not."
+  anchor: ose-landau

@@ -1,0 +1,45 @@
+id: poincare
+title: The Poincare Conjecture
+subtitle: Why every loop shrinking forces a three-sphere, and why smooth dimension four breaks the pattern
+lede: >-
+  Take a closed three-dimensional space in which every loop can be pulled tight to a point. Poincare asked in
+  1904 whether it must be the three-sphere. Grigori Perelman proved in 2002 and 2003 that it must, by letting
+  the space's own curvature flow like heat, cutting out the singularities that form, and showing that the
+  whole space vanishes in finite time. This page builds that proof from loops on surfaces to the last
+  inequality. It ends with a contrast from December 2026: in dimension four the topological statement is true
+  and the smooth statement is false.
+sources:
+  - key: milnor-clay
+    read: 2026-12-22
+  - key: perelman-entropy
+    read: 2026-12-22
+  - key: perelman-surgery
+    read: 2026-12-22
+  - key: perelman-extinction
+    read: 2026-12-22
+  - key: openai-381-scope
+    read: 2026-12-22
+  - key: openai-khovanov
+    read: 2026-12-22
+  - key: openai-yamabe
+    read: 2026-12-22
+  - key: openai-monopole
+    read: 2026-12-22
+  - key: openai-monoid
+    read: 2026-12-22
+parts:
+  - Closed simply connected 3-manifolds
+  - "Curvature as heat: Hamilton's Ricci flow"
+  - Perelman's proof
+  - "Across dimensions: why smooth 4D Poincare falls"
+chapters:
+  - 01-surfaces-and-loops
+  - 02-the-three-sphere
+  - 03-why-dimension-three
+  - 04-curvature-and-heat
+  - 05-hamiltons-program
+  - 06-entropy
+  - 07-canonical-neighborhoods
+  - 08-surgery
+  - 09-finite-extinction
+  - 10-across-dimensions

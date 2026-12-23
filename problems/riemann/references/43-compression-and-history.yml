@@ -1,0 +1,24 @@
+moura2021lean4:
+  authors: L. de Moura and S. Ullrich
+  title: The Lean 4 theorem prover and programming language
+  year: 2021
+  where: "Automated Deduction, CADE 28, Lecture Notes in Computer Science 12699, Springer, pp. 625-635"
+
+mathlib2020:
+  authors: The mathlib Community
+  title: The Lean mathematical library
+  year: 2020
+  where: "Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020), pp. 367-381"
+
+shannon1959:
+  authors: "C. E. Shannon"
+  title: "Coding theorems for a discrete source with a fidelity criterion"
+  year: 1959
+  where: "IRE National Convention Record 7, pp. 142-163"
+
+mccorvie-audit:
+  authors: "mccorvie and contributors"
+  title: "riemann-masullo: a community Lean 4 audit of The Music of the Primes"
+  year: 2026
+  where: "Repository mccorvie/riemann-masullo, cited here through audit notes of 2026-12-22"
+  url: https://github.com/mccorvie/riemann-masullo

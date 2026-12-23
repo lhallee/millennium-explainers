@@ -1,0 +1,20 @@
+- term: "complex multiplication"
+  pattern: "[Cc]omplex multiplication"
+  definition: "The property of having endomorphisms other than multiplication by integers."
+  anchor: d-ro-cm
+- term: "quadratic twist"
+  pattern: "[Qq]uadratic twists?"
+  definition: "The curve Dy^2 = x^3 + Ax + B, which becomes isomorphic to E over the field Q(sqrt(D))."
+  anchor: d-ro-twist
+- term: "Heegner hypothesis"
+  pattern: "Heegner hypothesis"
+  definition: "The condition that every prime dividing the conductor splits in the quadratic field K."
+  anchor: d-ro-heegner
+- term: "Heegner point"
+  pattern: "Heegner points?"
+  definition: "A canonical point on E over an imaginary quadratic field, built from modularity."
+  anchor: d-ro-point
+- term: "Euler system"
+  pattern: "Euler systems?"
+  definition: "A family of points or cohomology classes over many fields, tied together by trace relations."
+  anchor: t-ro-kolyvagin

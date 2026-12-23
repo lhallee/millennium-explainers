@@ -1,0 +1,24 @@
+- term: kinetic energy
+  pattern: "kinetic energy"
+  definition: 'The quantity $E=\frac12\int\abs{u}^2\,\dd x$. In an unforced flow it never increases.'
+  anchor: en-energy
+
+- term: enstrophy
+  pattern: "enstrophy"
+  definition: 'The quantity $Z=\frac12\int\abs{\omega}^2\,\dd x$, which measures the total size of the velocity gradient. No bound for all time is known in three dimensions.'
+  anchor: en-energy
+
+- term: weak solution
+  pattern: "weak solutions?"
+  definition: A velocity field that satisfies the equations after they are averaged against every smooth test field. It need not be differentiable.
+  anchor: d-en-weak
+
+- term: Leray-Hopf solution
+  pattern: "Leray-Hopf solutions?"
+  definition: A weak solution with finite energy that also satisfies the energy inequality.
+  anchor: t-en-leray
+
+- term: singular set
+  pattern: "singular set"
+  definition: The set of points in space and time near which a weak solution is unbounded.
+  anchor: en-partial

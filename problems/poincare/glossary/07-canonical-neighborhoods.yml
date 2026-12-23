@@ -1,0 +1,31 @@
+# Terms first defined in chapter 7.
+
+- term: reduced distance
+  pattern: "reduced (distance|length)"
+  definition: The cost of the cheapest path backward in time from a base point, scaled so that in flat space it equals the squared distance divided by four times the elapsed time.
+  anchor: d-cn-length
+
+- term: reduced volume
+  pattern: "reduced volume"
+  definition: The integral of a heat-kernel-like weight built from reduced distance. It never increases as one looks further into the past of a Ricci flow.
+  anchor: d-cn-length
+
+- term: ancient kappa-solution
+  pattern: "ancient \\$\\\\kappa\\$-solutions?|kappa-solutions?"
+  definition: A Ricci flow with an infinite past that is complete, not flat, has bounded nonnegative curvature, and is noncollapsed on all scales.
+  anchor: d-cn-kappa
+
+- term: asymptotic soliton
+  pattern: "asymptotic soliton"
+  definition: The shrinking shape that an ancient solution resembles in its distant past, after rescaling.
+  anchor: s-cn-kappa
+
+- term: strong neck
+  pattern: "strong \\$\\\\varepsilon\\$-neck|strong necks?"
+  definition: A region that is close to a round cylinder over a two-sphere now and has been close to a shrinking one for a unit of rescaled time.
+  anchor: d-cn-neck
+
+- term: Harnack inequality
+  pattern: "Harnack inequality"
+  definition: Hamilton's inequality for Ricci flows with nonnegative curvature. For an ancient solution it implies that scalar curvature at a point never decreases in time.
+  anchor: eq-cn-harnack

@@ -1,0 +1,12 @@
+chebyshev1852:
+  authors: "P. L. Chebyshev (Tchebichef)"
+  title: "Mémoire sur les nombres premiers"
+  year: 1852
+  where: "Journal de Mathématiques Pures et Appliquées 17, pp. 366-390"
+  url: https://eudml.org/doc/234762
+
+apostol:
+  authors: "T. M. Apostol"
+  title: "Introduction to Analytic Number Theory"
+  year: 1976
+  where: "Springer, Undergraduate Texts in Mathematics"

@@ -34,7 +34,7 @@ reports.
 - What cancels: the main amount between the bounds; the gains against `log c_B`; the constant `c₁` between the period
   and `a(log(a/κ̄) + c₁)`; the excesses `a log(κ̄ M rd_E/2π)` of the `m` lifts against `a log N`; `log x`, `log x₁`, `c₁`
   in `totalRemainder_eq`.
-- Literature named (MainInequality head): Pritsker 2005 (Gelfond–Schnirelman method); Granville–Stark 2000 (abc and
+- Literature named (MainInequality head): Pritsker 2005 (Gelfond-Schnirelman method); Granville-Stark 2000 (abc and
   Siegel zeros, negative discriminant); Bombieri 1973 (Bourbaki 430); van Frankenhuijsen 2008. Compact: "Chebyshev-order
   bounds, conditional CM heights, curves over F_q".
 
@@ -58,7 +58,7 @@ reports.
 - `jetSize_sub_mainPrimeSum_le`: `s_∞(a) − s_main ≤ a(mean log κ + log(M rd_E/2π)) + 1 + (log a)/2`, comment "The
   constant `c₁` cancels". `mul_jetSize_sub_mainPrimeSum_sub_le`: `m(s_∞(a) − s_main) − a log N ≤ 32 a log b`.
 - `Data.primeRemainder_le`: `R_{q₀}(x) ≤ φ(q₀) log⁶ b/m + |R_{q₀}(x₁)| + log b |R₁(x₁)|`.
-- `eventually_abs_primeRemainder_le`: `|R_q(y)| ≤ (log y)^(−B)` (Tauberian; also Siegel–Walfisz).
+- `eventually_abs_primeRemainder_le`: `|R_q(y)| ≤ (log y)^(−B)` (Tauberian; also Siegel-Walfisz).
 
 ## Derivatives that count primes (readable `src/New/Derivatives`)
 
@@ -73,7 +73,7 @@ reports.
 
 - `LFunction_ne_zero_of_primeRemainder_le`: eventual `R_q(x) ≤ x^(β−1)` for all primes `d` of a class excludes zeros of
   all `L(s, ψ)` mod `q` in `Re s > β`; "not the real zeros". Related work: Suzuki arXiv 2411.07436 (2024);
-  Montgomery–Vaughan §15.1–15.2; Landau 1905.
+  Montgomery-Vaughan §15.1-15.2; Landau 1905.
 - `New.grh` (compact): modulus `18480 q`, class `q₀/2 − 1` with square 1; parameters for every prime `d` of the class.
 - Compact: `IsPolar.exists_window_sub_mul_le`, `log x₁ ∈ [t, t²]`, `t = 10⁶ log x`.
 
@@ -82,4 +82,4 @@ reports.
 - `TwistedLattice`: maps `Θ_ξ`, one per twist; index `IndexLe`, covolume `CovolumeLe`, `Z(ξ) = det(Θ_ξ* Θ_ξ)`;
   `covolume_add_index_nonneg` ("A twist for each prime"); related work Bost 2001, Laurent 1994.
 - `Heights`: `HeightLe`; `nonneg_of_one`, "a form of the product formula". Related work Gaudron 2006,
-  Bombieri–Gubler 2006.
+  Bombieri-Gubler 2006.

@@ -1,0 +1,21 @@
+# Terms first defined in chapter 6.
+
+- term: Perelman's entropy
+  pattern: "entropy functional|Perelman's entropy"
+  definition: The functional W of a metric, a density, and a scale that combines scalar curvature, a gradient energy, and the entropy of the density. Along Ricci flow it never decreases.
+  anchor: d-en-entropy
+
+- term: conjugate heat equation
+  pattern: "conjugate heat equation"
+  definition: The heat equation run toward the past on a space that moves by Ricci flow, with a correction by scalar curvature that keeps the total mass constant.
+  anchor: eq-en-conjugate
+
+- term: gradient shrinking soliton
+  pattern: "(gradient )?shrinking solitons?"
+  definition: A shape that under Ricci flow only shrinks and slides along itself. Round spheres and the cylinder over a round two-sphere are examples.
+  anchor: t-en-monotone
+
+- term: noncollapsed
+  pattern: "noncollaps(ed|ing)"
+  definition: A space is noncollapsed if every ball whose curvature is at most one over its radius squared has a volume of at least a fixed multiple of the radius to the power of the dimension.
+  anchor: d-en-noncollapsed

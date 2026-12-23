@@ -1,0 +1,12 @@
+- term: "Riemann hypothesis for E"
+  pattern: "Riemann hypothesis for \\$L\\(E,s\\)\\$"
+  definition: "The statement that every zero of the completed L-function of E has real part 1."
+  anchor: t-er-rh
+- term: "explicit formula"
+  pattern: "[Ee]xplicit formula"
+  definition: "An identity between a weighted sum over prime powers and a sum over the zeros of an L-function."
+  anchor: eq-er-explicit
+- term: "synthetic intersection theory"
+  pattern: "[Ss]ynthetic intersection theory"
+  definition: "A replacement for intersections on a surface that uses only spaces of sections and evaluation maps on one copy of the curve."
+  anchor: er-synthetic

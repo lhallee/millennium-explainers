@@ -1,0 +1,18 @@
+chen-hou-2022:
+  authors: J. Chen and T. Y. Hou
+  title: "Stable nearly self-similar blowup of the 2D Boussinesq and 3D Euler equations with smooth data I: Analysis"
+  year: 2022
+  where: arXiv:2210.07191
+  url: https://arxiv.org/abs/2210.07191
+
+lifschitz-hameiri-1991:
+  authors: A. Lifschitz and E. Hameiri
+  title: Local stability conditions in fluid dynamics
+  year: 1991
+  where: Phys. Fluids A 3, 2644-2651
+
+friedlander-vishik-1991:
+  authors: S. Friedlander and M. M. Vishik
+  title: Instability criteria for the flow of an inviscid incompressible fluid
+  year: 1991
+  where: Phys. Rev. Lett. 66, 2204-2206

@@ -1,0 +1,29 @@
+- term: "Dirichlet character"
+  pattern: "Dirichlet characters?"
+  definition: "A multiplicative function on the integers that depends only on n modulo q and is 0 exactly when n shares a factor with q."
+  anchor: lew-remainder
+
+- term: "inert prime"
+  pattern: "inert primes?|primes? inert"
+  definition: "A prime that remains prime in the quadratic field K. The character of K is -1 there, and the prime is counted with weight 2."
+  anchor: lew-remainder
+
+- term: "split prime"
+  pattern: "split primes?"
+  definition: "A prime that factors into two different prime ideals of the quadratic field K. The character of K is 1 there, and the prime is counted with weight 0."
+  anchor: lew-remainder
+
+- term: "prime error"
+  pattern: "prime error"
+  definition: "The amount by which a weighted count of primes differs from its expected value. In the proof it is the quantity R_q(x)."
+  anchor: d-rh2-remainder
+
+- term: "Siegel zero"
+  pattern: "Siegel zeros?"
+  definition: "A hypothetical real zero, close to 1, of the L-function of a real character."
+  anchor: lew-real-axis
+
+- term: "zero-density theorem"
+  pattern: "zero-density theorems?"
+  definition: "A bound for how many zeros, or how many L-functions of a family, can violate the hypothesis by a given amount."
+  anchor: t-rh2-twist-choice

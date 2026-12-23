@@ -1,0 +1,14 @@
+- term: Cauchy sequence
+  pattern: 'Cauchy sequences?'
+  definition: 'A sequence whose terms get arbitrarily close to each other, so that it must converge in a complete space.'
+  anchor: p-fb-toy
+
+- term: renormalized observable
+  pattern: 'renormalized observables?'
+  definition: 'A combination of lattice observables with spacing-dependent coefficients, chosen so that its averages have limits.'
+  anchor: d-fb-observable
+
+- term: smeared correlation
+  pattern: 'smeared correlations?'
+  definition: 'A correlation integrated against a smooth test function of the positions.'
+  anchor: d-fb-observable

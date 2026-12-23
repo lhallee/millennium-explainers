@@ -1,0 +1,19 @@
+- term: supercritical
+  pattern: "supercritical"
+  definition: A quantity that shrinks when a flow is replaced by a smaller and faster copy. A bound on it does not prevent fine structure.
+  anchor: d-scale-critical
+
+- term: subcritical
+  pattern: "subcritical"
+  definition: A quantity that grows when a flow is replaced by a smaller and faster copy. A bound on it limits how fine the structure can be.
+  anchor: d-scale-critical
+
+- term: critical norm
+  pattern: "critical norms?"
+  definition: 'A norm that does not change under $u\mapsto\mu u(\mu x,\mu^2t)$. In three dimensions $L^3$ is one.'
+  anchor: d-scale-critical
+
+- term: zoom symmetry
+  pattern: "zoom symmetry"
+  definition: 'The rule that $\mu u(\mu x,\mu^2t)$ solves the Navier-Stokes equations whenever $u$ does, with the force rescaled to match.'
+  anchor: scale-symmetry

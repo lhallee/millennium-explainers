@@ -1,0 +1,12 @@
+- term: "Gram matrix"
+  pattern: "Gram matri(?:x|ces)"
+  definition: "The matrix of inner products of a list of vectors. Its rank is the number of independent directions among them."
+  anchor: re-gram
+- term: "slope"
+  pattern: "[Aa] slope"
+  definition: "The arithmetic degree of a lattice divided by its rank."
+  anchor: re-point
+- term: "near return"
+  pattern: "[Nn]ear return"
+  definition: "A translation that is long in the real geometry and close to the origin modulo a prime."
+  anchor: re-point

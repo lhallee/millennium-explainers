@@ -1,0 +1,21 @@
+# Problem macros, added to the shared set in AUTHORING.md. Owned by the main session.
+# Keys and values are single-quoted so that YAML keeps the backslashes. NOTATION.md defines what each one means.
+# Operators.
+'\curl': '\operatorname{curl}'
+'\Div': '\operatorname{div}'
+'\supp': '\operatorname{supp}'
+'\Leray': '\mathbb{P}'
+'\TT': '\mathbb{T}'
+'\Hdot': '\dot{H}'
+# Route one. The residual is the force that a chosen flow needs.
+'\Resid': '\mathcal{R}'
+'\lr': '\ell_r'
+'\lz': '\ell_z'
+'\Rey': '\mathrm{Re}'
+'\uB': 'u_B'
+'\pB': 'p_B'
+# Route two. The profile, its approximation, and the return map.
+'\Wa': 'W^{a}'
+'\Mono': '\mathcal{M}'
+'\Per': 'S'
+'\Cert': '\mathfrak{C}'

@@ -1,0 +1,20 @@
+# References first used in chapter 10.
+
+newman-1966:
+  authors: M. H. A. Newman
+  title: The engulfing theorem for topological manifolds
+  year: 1966
+  where: Annals of Mathematics 84, 555-571
+
+cerf-1968:
+  authors: J. Cerf
+  title: Sur les difféomorphismes de la sphère de dimension trois (Γ₄ = 0)
+  year: 1968
+  where: Lecture Notes in Mathematics 53, Springer
+
+donaldson-1983:
+  authors: S. K. Donaldson
+  title: An application of gauge theory to four-dimensional topology
+  year: 1983
+  where: Journal of Differential Geometry 18, 279-315
+  url: https://doi.org/10.4310/jdg/1214437665

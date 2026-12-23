@@ -1,0 +1,12 @@
+- term: "expected divisibility"
+  pattern: "\\bexpected divisibility\\b"
+  definition: "The main term of the divisibility of one long derivative. The remainder is the actual divisibility minus this amount."
+  anchor: asm-ledger
+- term: "primitive character"
+  pattern: "\\bprimitive characters?\\b"
+  definition: "A Dirichlet character that does not come from a character of a smaller modulus. Every L-function is that of a primitive character times finitely many simple factors."
+  anchor: t-rh2-five
+- term: "Mathlib"
+  pattern: "\\bMathlib\\b"
+  definition: "The public library of formal mathematics for the proof assistant Lean. It contains a statement of the Riemann Hypothesis."
+  anchor: asm-theorems

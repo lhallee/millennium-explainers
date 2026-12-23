@@ -1,0 +1,13 @@
+ymg-assessment-1:
+  authors: Yang-Mills group
+  title: Validation of the OpenAI Yang-Mills construction
+  year: 2026
+  where: "Release of 2026-11-10, 35 pages, prepared by M. R. Douglas, A. Jaffe, R. Nissim, and F. Rajasekaran, and approved by the group"
+  url: https://github.com/yang-mills-group/YM
+
+jaffe-witten:
+  authors: A. Jaffe and E. Witten
+  title: Quantum Yang-Mills Theory
+  year: 2000
+  where: "Official problem statement, Clay Mathematics Institute; also in The Millennium Prize Problems, J. Carlson, A. Jaffe, and A. Wiles, eds., AMS and CMI, 2006"
+  url: https://www.claymath.org/millennium/yang-mills-the-maths-gap/

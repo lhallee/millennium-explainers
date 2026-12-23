@@ -1,0 +1,28 @@
+- term: "algebraic rank"
+  pattern: "[Aa]lgebraic ranks?"
+  definition: "The number of independent rational points of infinite order."
+  anchor: d-tc-ran
+- term: "analytic rank"
+  pattern: "[Aa]nalytic ranks?"
+  definition: "The order of vanishing of L(E,s) at s = 1."
+  anchor: d-tc-ran
+- term: "rank conjecture"
+  pattern: "[Rr]ank conjecture"
+  definition: "The statement that the algebraic rank equals the analytic rank. It is the official Millennium problem."
+  anchor: c-tc-rank
+- term: "leading-term formula"
+  pattern: "[Ll]eading-term formula"
+  definition: "The stronger prediction for the first nonzero Taylor coefficient of L(E,s) at s = 1. It is open over Q in rank two or more."
+  anchor: c-tc-leading
+- term: "regulator"
+  pattern: "[Rr]egulators?"
+  definition: "The determinant of the height pairing on a basis of the rational points modulo torsion."
+  anchor: c-tc-leading
+- term: "Tamagawa number"
+  pattern: "Tamagawa numbers?"
+  definition: "For a bad prime p, the index of the points with nonsingular reduction in the group of p-adic points."
+  anchor: c-tc-leading
+- term: "congruent number"
+  pattern: "[Cc]ongruent numbers?"
+  definition: "A positive integer that is the area of a right triangle with rational sides."
+  anchor: p-tc-triangle

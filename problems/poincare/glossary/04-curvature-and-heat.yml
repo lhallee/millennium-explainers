@@ -1,0 +1,39 @@
+- term: Riemannian metric
+  pattern: "Riemannian metrics?"
+  definition: A smoothly varying inner product on the tangent spaces of a manifold. It gives lengths, angles, distances, and volumes.
+  anchor: d-ch-metric
+
+- term: Gaussian curvature
+  pattern: "Gaussian curvature"
+  definition: The number that measures how much the circumference of a small geodesic circle on a surface falls short of the flat value. It is positive on a sphere and negative on a saddle.
+  anchor: d-ch-gauss
+
+- term: Gauss-Bonnet theorem
+  pattern: "Gauss-Bonnet( theorem)?"
+  definition: The total Gaussian curvature of a closed surface is 2 pi times its Euler characteristic, whatever the metric.
+  anchor: t-ch-gauss-bonnet
+
+- term: sectional curvature
+  pattern: "sectional curvatures?"
+  definition: The Gaussian curvature of the surface swept out by geodesics leaving a point in the directions of a chosen plane.
+  anchor: d-ch-ricci
+
+- term: Ricci curvature
+  pattern: "Ricci (curvature|tensor)"
+  definition: For a unit direction, the sum of the sectional curvatures of perpendicular planes that contain it. It is a symmetric form like the metric, and it controls how volume differs from flat volume.
+  anchor: d-ch-ricci
+
+- term: scalar curvature
+  pattern: "scalar curvatures?"
+  definition: The trace of the Ricci curvature, a single number at each point. A round three-sphere of radius r has scalar curvature 6 divided by r squared.
+  anchor: d-ch-ricci
+
+- term: Ricci flow
+  pattern: "Ricci flow"
+  definition: The evolution of a metric whose rate of change is minus two times its Ricci curvature. Positively curved directions shrink and negatively curved ones stretch.
+  anchor: d-ch-flow
+
+- term: maximum principle
+  pattern: "maximum principle"
+  definition: For a heat-type equation, the minimum of the solution stays above the solution of the ordinary differential equation obtained by dropping the Laplacian.
+  anchor: t-ch-max-principle

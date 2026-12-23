@@ -1,0 +1,20 @@
+# References first used in chapter 4.
+docarmo-surfaces:
+  authors: M. P. do Carmo
+  title: Differential Geometry of Curves and Surfaces
+  year: 1976
+  where: Prentice-Hall
+
+chow-knopf:
+  authors: B. Chow and D. Knopf
+  title: "The Ricci Flow: An Introduction"
+  year: 2004
+  where: "Mathematical Surveys and Monographs 110, American Mathematical Society"
+
+# Bibliographic details and url checked by search on 2026-12-22.
+deturck-1983:
+  authors: D. M. DeTurck
+  title: Deforming metrics in the direction of their Ricci tensors
+  year: 1983
+  where: Journal of Differential Geometry 18, 157-162
+  url: https://doi.org/10.4310/jdg/1214509286

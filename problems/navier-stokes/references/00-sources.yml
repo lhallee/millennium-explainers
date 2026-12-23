@@ -1,0 +1,182 @@
+# The page's primary sources and the classical results it leans on. Owned by the main session. Any chapter file that
+# repeats one of these keys must repeat the entry exactly.
+# The first group was read directly. The rest are cited for the statement or role that the first group gives them, and
+# their bibliographic details were checked against the reference lists of the two 2026 papers unless marked otherwise.
+
+# Read directly.
+clay-navier-stokes:
+  authors: C. L. Fefferman
+  title: Existence and Smoothness of the Navier-Stokes Equation
+  year: 2000
+  where: "Clay Mathematics Institute problem description, 6 pages, read 2026-12-22. Reprinted in The Millennium Prize Problems, J. Carlson, A. Jaffe, and A. Wiles (eds.), CMI and AMS, 2006, pp. 57-67"
+  url: https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf
+
+openai-ns-2026:
+  authors: OpenAI
+  title: Finite time blowup for Navier-Stokes
+  year: 2026
+  where: "Preprint, 166 pages, PDF dated 2026-09-08, read 2026-12-22"
+  url: https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf
+
+openai-euler-2026:
+  authors: OpenAI
+  title: Finite time blowup for the Euler equation
+  year: 2026
+  where: "Preprint, 57 pages, PDF dated 2026-09-08, read 2026-12-22"
+  url: https://cdn.openai.com/pdf/315b36cd-ec98-4023-8342-93345194ece1/euler.pdf
+
+openai-lean:
+  authors: OpenAI
+  title: NavierStokesAndEuler, Lean 4 formalization of both papers
+  year: 2026
+  where: "Git repository at commit f9e8bc5b, Lean 4.34.0-rc2, read 2026-12-22, not rebuilt here"
+  url: https://github.com/openai/NavierStokesAndEuler
+
+alpoge-buckmaster-2026:
+  authors: L. Alpöge and T. Buckmaster
+  title: Finite-time blow-up for the Navier-Stokes equations
+  year: 2026
+  where: "Preprint, 79 pages, PDF dated 2026-11-20, read 2026-12-22"
+  url: https://github.com/tristanbuckmaster/navier-stokes
+
+alpoge-buckmaster-lean:
+  authors: L. Alpöge and T. Buckmaster
+  title: Lean 4 formalization accompanying the paper
+  year: 2026
+  where: "Directory lean of the repository at commit ad53419d, Lean 4.33.1, read 2026-12-22, not rebuilt here"
+  url: https://github.com/tristanbuckmaster/navier-stokes
+
+# Classical theory.
+leray-1934:
+  authors: J. Leray
+  title: Sur le mouvement d'un liquide visqueux emplissant l'espace
+  year: 1934
+  where: Acta Math. 63, 193-248
+  url: https://doi.org/10.1007/BF02547354
+
+beale-kato-majda-1984:
+  authors: J. T. Beale, T. Kato, and A. Majda
+  title: Remarks on the breakdown of smooth solutions for the 3-D Euler equations
+  year: 1984
+  where: Comm. Math. Phys. 94, no. 1, 61-66
+  url: https://doi.org/10.1007/BF01212349
+
+caffarelli-kohn-nirenberg-1982:
+  authors: L. Caffarelli, R. Kohn, and L. Nirenberg
+  title: Partial regularity of suitable weak solutions of the Navier-Stokes equations
+  year: 1982
+  where: Comm. Pure Appl. Math. 35, no. 6, 771-831
+  url: https://doi.org/10.1002/cpa.3160350604
+
+ladyzhenskaya-1969:
+  authors: O. A. Ladyzhenskaya
+  title: The Mathematical Theory of Viscous Incompressible Flow
+  year: 1969
+  where: Second edition, Gordon and Breach
+
+majda-bertozzi-2002:
+  authors: A. J. Majda and A. L. Bertozzi
+  title: Vorticity and Incompressible Flow
+  year: 2002
+  where: Cambridge University Press
+
+# What cannot happen: limits on self-similar and scale-critical blow-up.
+necas-ruzicka-sverak-1996:
+  authors: J. Nečas, M. Růžička, and V. Šverák
+  title: On Leray's self-similar solutions of the Navier-Stokes equations
+  year: 1996
+  where: Acta Math. 176, 283-294
+  url: https://doi.org/10.1007/BF02551584
+
+tsai-1998:
+  authors: T.-P. Tsai
+  title: On Leray's self-similar solutions of the Navier-Stokes equations satisfying local energy estimates
+  year: 1998
+  where: Arch. Rational Mech. Anal. 143, 29-51
+  url: https://doi.org/10.1007/s002050050099
+
+escauriaza-seregin-sverak-2003:
+  authors: L. Escauriaza, G. A. Seregin, and V. Šverák
+  title: "$L_{3,\\infty}$-solutions of the Navier-Stokes equations and backward uniqueness"
+  year: 2003
+  where: Russian Math. Surveys 58, no. 2, 211-250
+  url: https://doi.org/10.1070/RM2003v058n02ABEH000609
+
+chae-wolf-2017:
+  authors: D. Chae and J. Wolf
+  title: Removing discretely self-similar singularities for the 3D Navier-Stokes equations
+  year: 2017
+  where: Comm. Partial Differential Equations 42, 1359-1374
+  url: https://doi.org/10.1080/03605302.2017.1358275
+
+bradshaw-tsai-2017:
+  authors: Z. Bradshaw and T.-P. Tsai
+  title: Rotationally corrected scaling invariant solutions to the Navier-Stokes equations
+  year: 2017
+  where: Comm. Partial Differential Equations 42, 1065-1087
+  url: https://doi.org/10.1080/03605302.2017.1323922
+
+pineau-vicol-2026:
+  authors: B. Pineau and V. Vicol
+  title: On rotated backwards self-similar solutions of the incompressible 3D Navier-Stokes equations
+  year: 2026
+  where: arXiv:2607.09619v2
+  url: https://arxiv.org/abs/2607.09619
+
+# Steps toward blow-up.
+tao-2016:
+  authors: T. Tao
+  title: Finite time blowup for an averaged three-dimensional Navier-Stokes equation
+  year: 2016
+  where: J. Amer. Math. Soc. 29, no. 3, 601-674
+  url: https://doi.org/10.1090/jams/838
+
+elgindi-2021:
+  authors: T. M. Elgindi
+  title: "Finite-time singularity formation for $C^{1,\\alpha}$ solutions to the incompressible Euler equations on $\\mathbb{R}^3$"
+  year: 2021
+  where: Ann. of Math. (2) 194, no. 3, 647-727
+  url: https://doi.org/10.4007/annals.2021.194.3.2
+
+cordoba-martinez-zoroa-2023:
+  authors: D. Córdoba and L. Martínez-Zoroa
+  title: "Blow-up for the incompressible 3D-Euler equations with uniform $C^{1,\\frac12-\\epsilon}\\cap L^2$ force"
+  year: 2023
+  where: arXiv:2309.08495
+  url: https://arxiv.org/abs/2309.08495
+
+cordoba-martinez-zoroa-zheng-2026:
+  authors: D. Córdoba, L. Martínez-Zoroa, and F. Zheng
+  title: "Finite time blow-up for the hypodissipative Navier Stokes equations with a force in $L^1_tC^{1,\\epsilon}_x\\cap L^\\infty_tL^2_x$"
+  year: 2026
+  where: Arch. Ration. Mech. Anal. 250, 38
+  url: https://doi.org/10.1007/s00205-026-02198-0
+
+# Tools.
+daneri-szekelyhidi-2017:
+  authors: S. Daneri and L. Székelyhidi, Jr.
+  title: Non-uniqueness and h-principle for Hölder-continuous weak solutions of the Euler equations
+  year: 2017
+  where: Arch. Ration. Mech. Anal. 224, 471-514
+  url: https://doi.org/10.1007/s00205-017-1081-8
+
+craik-criminale-1986:
+  authors: A. D. D. Craik and W. O. Criminale
+  title: "Evolution of wavelike disturbances in shear flows: a class of exact solutions of the Navier-Stokes equations"
+  year: 1986
+  where: Proc. R. Soc. Lond. A 406, no. 1830, 13-26
+  url: https://doi.org/10.1098/rspa.1986.0061
+
+johansson-2017:
+  authors: F. Johansson
+  title: "Arb: efficient arbitrary-precision midpoint-radius interval arithmetic"
+  year: 2017
+  where: IEEE Trans. Comput. 66, 1281-1292
+  url: https://doi.org/10.1109/TC.2017.2690633
+
+gomez-serrano-2019:
+  authors: J. Gómez-Serrano
+  title: "Computer-assisted proofs in PDE: a survey"
+  year: 2019
+  where: SeMA J. 76, 459-484
+  url: https://doi.org/10.1007/s40324-019-00186-x

@@ -1,0 +1,19 @@
+- term: periodic similarity profile
+  pattern: "[Pp]eriodic similarity profiles?"
+  definition: 'A smooth, decaying, nonzero solution of the unforced equations in the zooming frame that repeats after a period $S$, up to an isometry.'
+  anchor: d-prof-profile
+
+- term: return map
+  pattern: "return map"
+  definition: 'The linear map that takes a small error at the start of one period to the rescaled error at the start of the next.'
+  anchor: prof-return
+
+- term: compact operator
+  pattern: "compact operator"
+  definition: 'A linear operator that turns weakly convergent sequences into strongly convergent ones. It is a limit of operators of finite rank.'
+  anchor: t-prof-spectrum
+
+- term: essential spectrum
+  pattern: "essential spectrum"
+  definition: 'The part of the spectrum that does not change when a compact operator is added. Outside it there are only isolated eigenvalues of finite multiplicity.'
+  anchor: t-prof-spectrum

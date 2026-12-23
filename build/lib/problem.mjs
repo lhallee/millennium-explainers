@@ -183,9 +183,19 @@ export function buildProblem({ problemDir, draft = false }) {
     }
   };
 
+  // Filter chapter-scoped YAML files (`NN-slug.yml` where NN != 00) to chapters listed in `problem.yml`,
+  // keeping `00-*.yml` and non-numbered files (like `_demo`'s) always loaded so retired chapters never break builds.
+  const chapterNames = Array.isArray(problem.chapters) ? problem.chapters : [];
+  const chapterSet = new Set(chapterNames);
+  const keepYaml = (file) => {
+    const base = path.basename(file, '.yml');
+    if (/^\d\d-/.test(base) && !base.startsWith('00-')) return chapterSet.has(base);
+    return true;
+  };
+
   // References: one file per chapter, merged. Equal duplicates are fine; conflicting ones are errors.
   const refDir = path.join(problemDir, 'references');
-  for (const file of listFiles(refDir, '.yml')) {
+  for (const file of listFiles(refDir, '.yml').filter(keepYaml)) {
     checkControls(ctx.relPath(file), fs.readFileSync(file, 'utf8'), ctx);
     const data = readYaml(file, ctx);
     if (data == null) continue;
@@ -205,7 +215,6 @@ export function buildProblem({ problemDir, draft = false }) {
   }
 
   // Chapters.
-  const chapterNames = Array.isArray(problem.chapters) ? problem.chapters : [];
   const chapters = [];
   const chapterDir = path.join(problemDir, 'chapters');
   const listed = new Set(chapterNames.map((n) => `${n}.md`));
@@ -260,7 +269,7 @@ export function buildProblem({ problemDir, draft = false }) {
   // Glossary: one file per chapter, merged.
   const glossary = [];
   const glossaryByTerm = new Map();
-  for (const file of listFiles(path.join(problemDir, 'glossary'), '.yml')) {
+  for (const file of listFiles(path.join(problemDir, 'glossary'), '.yml').filter(keepYaml)) {
     checkControls(ctx.relPath(file), fs.readFileSync(file, 'utf8'), ctx);
     const data = readYaml(file, ctx);
     if (data == null) continue;

@@ -1,0 +1,29 @@
+- term: path integral
+  pattern: 'path integrals?'
+  definition: 'A formal average over all fields with weight exp(-action). It is an instruction to approximate and take a limit, and not yet a definition.'
+  anchor: eq-pi-formal
+
+- term: Hamiltonian
+  pattern: 'Hamiltonians?'
+  definition: 'The energy operator H of a quantum theory. It generates the evolution in time, and its spectrum is the set of possible energies.'
+  anchor: eq-pi-decay
+
+- term: reflection positivity
+  pattern: 'reflection[- ]positiv(?:ity|e)'
+  definition: 'The requirement that the average of a function of the field at positive times multiplied by its mirror image in time is never negative.'
+  anchor: eq-pi-rp
+
+- term: Osterwalder-Schrader axioms
+  pattern: 'Osterwalder-Schrader axioms?'
+  definition: 'Conditions on Euclidean correlations, including reflection positivity and rotation invariance, that allow a relativistic quantum theory to be reconstructed.'
+  anchor: d-pi-os
+
+- term: Wightman axioms
+  pattern: 'Wightman axioms?'
+  definition: 'Conditions on field operators in real space-time, namely relativity, positive energy, a vacuum, a common domain, locality, and completeness. They do not include a mass gap.'
+  anchor: d-pi-wightman
+
+- term: clustering
+  pattern: 'clustering'
+  definition: 'The factorization of correlations of two groups of fields as the groups move far apart.'
+  anchor: d-pi-os

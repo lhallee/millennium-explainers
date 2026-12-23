@@ -1,0 +1,14 @@
+- term: area law
+  pattern: 'area laws?'
+  definition: 'Exponential decay of large Wilson loops in the area that they enclose.'
+  anchor: d-mg-laws
+
+- term: perimeter law
+  pattern: 'perimeter laws?'
+  definition: 'Exponential decay of large Wilson loops in the length of their edge only.'
+  anchor: d-mg-laws
+
+- term: string tension
+  pattern: 'string tensions?'
+  definition: 'The coefficient of the area in an area law, equal to the energy per unit length between distant heavy charges.'
+  anchor: d-mg-laws

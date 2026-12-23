@@ -1,0 +1,65 @@
+neukirch-ant:
+  authors: J. Neukirch
+  title: Algebraic Number Theory
+  year: 1999
+  where: Springer, Grundlehren der mathematischen Wissenschaften 322
+
+chowlaselberg1967:
+  authors: S. Chowla and A. Selberg
+  title: On Epstein's zeta-function
+  year: 1967
+  where: Journal für die reine und angewandte Mathematik 227, pp. 86-110
+
+atiyahbott1967:
+  authors: M. F. Atiyah and R. Bott
+  title: A Lefschetz fixed point formula for elliptic complexes, I and II
+  year: 1967
+  where: Annals of Mathematics 86 (1967), pp. 374-407, and 88 (1968), pp. 451-491
+
+kudla1984:
+  authors: S. S. Kudla
+  title: Seesaw dual reductive pairs
+  year: 1984
+  where: "In Automorphic Forms of Several Variables (Katata, 1983), Progress in Mathematics 46, Birkhäuser, pp. 244-268"
+
+siegel1935:
+  authors: C. L. Siegel
+  title: Über die analytische Theorie der quadratischen Formen
+  year: 1935
+  where: Annals of Mathematics 36, pp. 527-606
+
+weil1965:
+  authors: A. Weil
+  title: Sur la formule de Siegel dans la théorie des groupes classiques
+  year: 1965
+  where: Acta Mathematica 113, pp. 1-87
+
+rallis1984:
+  authors: S. Rallis
+  title: Injectivity properties of liftings associated to Weil representations
+  year: 1984
+  where: Compositio Mathematica 52, pp. 139-169
+
+mazur-wiles1984:
+  authors: "B. Mazur and A. Wiles"
+  title: "Class fields of abelian extensions of Q"
+  year: 1984
+  where: "Inventiones Mathematicae 76, pp. 179-330"
+
+behrend1946:
+  authors: "F. A. Behrend"
+  title: "On sets of integers which contain no three terms in arithmetical progression"
+  year: 1946
+  where: "Proceedings of the National Academy of Sciences 32, pp. 331-332"
+
+kisin2006:
+  authors: "M. Kisin"
+  title: "Crystalline representations and F-crystals"
+  year: 2006
+  where: "In Algebraic Geometry and Number Theory, Progress in Mathematics 253, Birkhäuser, pp. 459-496"
+
+bhatt-morrow-scholze2018:
+  authors: "B. Bhatt, M. Morrow, and P. Scholze"
+  title: "Integral p-adic Hodge theory"
+  year: 2018
+  where: "Publications Mathématiques de l'IHÉS 128, pp. 219-397"

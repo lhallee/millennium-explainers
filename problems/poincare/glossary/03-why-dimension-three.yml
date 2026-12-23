@@ -1,0 +1,29 @@
+- term: general position
+  pattern: "general position"
+  definition: The position that two submanifolds take after a typical small push, in which they cross as little as their dimensions allow. Two disks in general position in an n-manifold meet in dimension 4 - n.
+  anchor: t-wd-general-position
+
+- term: contractible
+  pattern: "contractible (open )?3-manifolds?"
+  definition: A 3-manifold that can be deformed, as a whole, to a single point. Flat space is one, and Whitehead's manifold is another.
+  anchor: s-wd-whitehead
+
+- term: connected sum
+  pattern: "connected sums?"
+  definition: The manifold made by removing a ball from each of two manifolds and gluing the boundary spheres together. The three-sphere is its unit.
+  anchor: d-wd-connected-sum
+
+- term: prime manifold
+  pattern: "prime (3-manifolds?|manifolds?|pieces?|summands?)"
+  definition: A closed 3-manifold, not the three-sphere, that is a connected sum only in the trivial way, with the three-sphere as one of the two summands.
+  anchor: d-wd-connected-sum
+
+- term: free product
+  pattern: "free products?"
+  definition: The group made from two groups by multiplying their elements in alternation with no relations between the two. It is trivial only when both groups are.
+  anchor: t-wd-prime-reduction
+
+- term: geometrization
+  pattern: "geometrization"
+  definition: Thurston's statement that every closed 3-manifold can be cut along spheres and tori into pieces that each carry one of eight homogeneous geometries.
+  anchor: t-wd-geometrization

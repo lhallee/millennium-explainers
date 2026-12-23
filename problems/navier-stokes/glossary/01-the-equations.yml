@@ -1,0 +1,39 @@
+- term: material derivative
+  pattern: "material derivatives?|material acceleration"
+  definition: 'The rate of change seen by a particle carried by the flow, $\partial_t+u\cdot\nabla$. It adds the change at a fixed place to the change caused by moving to a new place.'
+  anchor: eq-material
+
+- term: viscosity
+  pattern: "viscosity"
+  definition: 'The constant $\nu$ that measures internal friction. It damps a wave of frequency $k$ at the rate $4\pi^2\nu\abs{k}^2$, and $\nu=0$ gives the Euler equation.'
+  anchor: eq-viscosity
+
+- term: incompressible
+  pattern: "incompressibility|incompressible"
+  definition: 'A flow that keeps the volume of every piece of fluid, which means $\Div u=0$.'
+  anchor: eq-pressure
+
+- term: Leray projection
+  pattern: "Leray projections?"
+  definition: 'The orthogonal projection $\Leray$ of a vector field onto its divergence-free part. It removes the gradient part, which is what pressure does.'
+  anchor: t-eq-leray
+
+- term: nonlocal
+  pattern: "nonlocal"
+  definition: An operation whose value at one point depends on its input at every point. Pressure depends on the velocity in this way.
+  anchor: eq-pressure
+
+- term: unforced flow
+  pattern: "unforced flows?"
+  definition: 'A flow with external force $f\equiv0$. It evolves from its initial velocity alone.'
+  anchor: eq-velocity
+
+- term: forced flow
+  pattern: "forced flows?"
+  definition: 'A flow with an external force $f\not\equiv0$, chosen in advance as a function of space and time.'
+  anchor: eq-velocity
+
+- term: bounded energy
+  pattern: "bounded energy"
+  definition: 'The requirement that $\int\abs{u(x,t)}^2\,\dd x$ stay below one constant for all times. It is condition (7) of the Clay statement.'
+  anchor: d-eq-smooth

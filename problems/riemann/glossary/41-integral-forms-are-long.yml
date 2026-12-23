@@ -1,0 +1,16 @@
+- term: "infinite place"
+  pattern: "\\binfinite places?\\b"
+  definition: "A place is one way to measure the size of a number. There is one for each prime, and the infinite place is the ordinary absolute value."
+  anchor: ilg-product
+- term: "good twist"
+  pattern: "\\bgood twists?\\b"
+  definition: "A character of finite order, chosen for one prime, for which the volumes and congruences in the lifts have almost no accidental divisibility by that prime."
+  anchor: ilg-twist
+- term: "Selmer group"
+  pattern: "\\bSelmer groups?\\b"
+  definition: "A finite group that counts extensions of Galois representations with a condition at each prime. A congruence between a lift and another form gives a nonzero element of it."
+  anchor: t-rh2-denominators
+- term: "Galois representation"
+  pattern: "\\bGalois representations?\\b"
+  definition: "A way for the symmetries of algebraic numbers to act on a vector space. Each eigenform in the proof has one."
+  anchor: t-rh2-denominators

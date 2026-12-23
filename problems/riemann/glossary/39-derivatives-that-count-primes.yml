@@ -1,0 +1,16 @@
+- term: non-split prime
+  pattern: "non-split primes?"
+  definition: A prime $p$ that is either inert ($\chi_K(p) = -1$) or ramified ($\chi_K(p) = 0$) in $K = \QQ(\sqrt{-\mathsf d})$; these are the exact primes weighted positively by $1 - \chi_K(p)$.
+  anchor: pdr-frobenius
+- term: Frobenius congruence
+  pattern: "Frobenius congruence"
+  definition: The formal power series congruence $\theta(\pi_p z) \equiv \theta(z)^{q_p} \pmod{\pi_p}$ satisfied by the normalized CM theta series at every non-split prime $p$, serving as the integer counterpart of $h(\Frob P) = h(P)^q$.
+  anchor: t-rh2-frobenius-congruence
+- term: lemniscate sine
+  pattern: "lemniscate sine"
+  definition: The CM elliptic function $\operatorname{sl}(z)$ satisfying $(\operatorname{sl}'(z))^2 = 1 - \operatorname{sl}(z)^4$, $\operatorname{sl}(0) = 0$, $\operatorname{sl}'(0) = 1$, whose Taylor coefficients $A_n$ exhibit inert-prime divisibility at slope $p/(p^2-1)$.
+  anchor: pdr-lemniscate
+- term: Fock space
+  pattern: "Fock space"
+  definition: The Gaussian-weighted Hilbert space of holomorphic functions with weight $e^{-\lvert z\rvert^2}$, in which the squared norm of $z^a$ equals $\pi a!$ and concentrates near radius $\sqrt a$.
+  anchor: pdr-size

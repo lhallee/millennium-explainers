@@ -1,0 +1,19 @@
+- term: profile
+  pattern: "velocity profile|profile pressure"
+  definition: 'The velocity $W$ and the pressure $q$ as seen in the frame that zooms in on the singular point, with $y=x/\sqrt{T-t}$.'
+  anchor: self-frame
+
+- term: discretely self-similar
+  pattern: "[Dd]iscretely self-similar"
+  definition: 'Said of a flow that returns to itself, smaller, faster, and possibly turned, each time the clock $s=\log\frac{T}{T-t}$ advances by a fixed period $S$.'
+  anchor: t-self-dss
+
+- term: exactly self-similar
+  pattern: "[Ee]xactly self-similar"
+  definition: 'Said of a flow $\tau^{-1/2}W(x/\sqrt\tau)$ whose profile does not change at all in the zooming frame.'
+  anchor: self-exact
+
+- term: Type I
+  pattern: "Type I"
+  definition: 'A bound of the form $\abs{u}\le C(\abs{x}+\sqrt{T-t})^{-1}$, the growth rate that matches the zoom symmetry.'
+  anchor: self-discrete

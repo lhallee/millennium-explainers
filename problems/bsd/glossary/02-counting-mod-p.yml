@@ -1,0 +1,12 @@
+- term: "good reduction"
+  pattern: "[Gg]ood reduction"
+  definition: "The equation of the curve stays smooth modulo the prime p."
+  anchor: d-cm-good
+- term: "Hasse's bound"
+  pattern: "Hasse's bound"
+  definition: "The number of points modulo p differs from p + 1 by at most 2 times the square root of p."
+  anchor: t-cm-hasse
+- term: "trace of Frobenius"
+  pattern: "[Tt]races? of Frobenius"
+  definition: "The integer a_p = p + 1 - #E(F_p), the deviation of the point count from p + 1."
+  anchor: d-cm-trace

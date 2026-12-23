@@ -1,0 +1,20 @@
+- term: "Euler product"
+  pattern: "Euler products?"
+  definition: "A product with one factor for each prime. For an elliptic curve it converges when the real part of s exceeds 3/2."
+  anchor: d-lf-l
+- term: "conductor"
+  pattern: "[Cc]onductor"
+  definition: "A positive integer N whose prime factors are exactly the primes of bad reduction."
+  anchor: d-lf-conductor
+- term: "modularity"
+  pattern: "[Mm]odularity"
+  definition: "The theorem that the coefficients a_n of an elliptic curve over Q are those of a cusp form of weight 2."
+  anchor: t-lf-modularity
+- term: "functional equation"
+  pattern: "[Ff]unctional equation"
+  definition: "The symmetry of the complete L-function that exchanges s and 2 - s, up to a sign."
+  anchor: t-lf-continuation
+- term: "root number"
+  pattern: "[Rr]oot numbers?"
+  definition: "The sign in the functional equation. It decides whether the order of vanishing at s = 1 is even or odd."
+  anchor: d-lf-sign

@@ -1,0 +1,20 @@
+sussman-alpoge-repo:
+  authors: E. Sussman and L. Alpöge
+  title: Yang-Mills LLM experiment
+  year: 2026
+  where: "Repository README; its authors describe the content as work in progress, tentative, and pending verification"
+  url: https://github.com/ethanwsussman/Yang--Mills-LLM-experiment
+
+sussman-alpoge-rp1:
+  authors: E. Sussman, with Astra
+  title: Rotation invariance from lattice symmetry and reflection positivity
+  year: 2026
+  where: "Manuscript RPM1 in the Yang-Mills LLM experiment repository, described there as half-written by Sussman and completed by Astra"
+  url: https://github.com/ethanwsussman/Yang--Mills-LLM-experiment
+
+sussman-alpoge-ym4:
+  authors: E. Sussman and L. Alpöge
+  title: "YM4 assembly outline: a scalar action-density theory for four-dimensional SU(2)"
+  year: 2026
+  where: "24 pages, mapping a 1,394-page source frozen on 2026-11-07; six of its fifteen boxes are marked not closed"
+  url: https://github.com/ethanwsussman/Yang--Mills-LLM-experiment

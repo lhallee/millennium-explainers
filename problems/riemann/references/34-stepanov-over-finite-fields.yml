@@ -1,0 +1,35 @@
+hasse1936:
+  authors: "H. Hasse"
+  title: "Zur Theorie der abstrakten elliptischen Funktionenkörper I, II, III"
+  year: 1936
+  where: "Journal für die reine und angewandte Mathematik 175"
+
+weil1948:
+  authors: "A. Weil"
+  title: "Sur les courbes algébriques et les variétés qui s'en déduisent"
+  year: 1948
+  where: "Actualités Scientifiques et Industrielles 1041, Hermann, Paris"
+
+stepanov1969:
+  authors: "S. A. Stepanov"
+  title: "On the number of points of a hyperelliptic curve over a finite prime field"
+  year: 1969
+  where: "Izvestiya Akademii Nauk SSSR, Seriya Matematicheskaya 33, pp. 1171-1181"
+
+bombieri1974:
+  authors: "E. Bombieri"
+  title: "Counting points on curves over finite fields (d'après S. A. Stepanov)"
+  year: 1974
+  where: "Séminaire Bourbaki, 25e année (1972/73), Exposé 430, Lecture Notes in Mathematics 383, Springer, pp. 234-241"
+
+rosen2002:
+  authors: "M. Rosen"
+  title: "Number Theory in Function Fields"
+  year: 2002
+  where: "Springer, Graduate Texts in Mathematics 210"
+
+hartshorne1977:
+  authors: "R. Hartshorne"
+  title: "Algebraic Geometry"
+  year: 1977
+  where: "Springer, Graduate Texts in Mathematics 52"

@@ -1,0 +1,28 @@
+- term: "restriction of tensors"
+  pattern: "[Rr]estriction"
+  definition: "Obtaining one tensor from another by applying a linear map at each site."
+  anchor: d-tg-restriction
+- term: "spectral point"
+  pattern: "[Ss]pectral points?"
+  definition: "A function on tensors that is additive, multiplicative, and does not increase under restriction, as the rank of a matrix."
+  anchor: d-tg-spectral
+- term: "mean width"
+  pattern: "[Mm]ean width"
+  definition: "The average length of the shadows of a set, scaled so that a segment gets its length. In the plane it is half the perimeter of the convex hull."
+  anchor: d-tg-width
+- term: "arithmetic degree"
+  pattern: "[Aa]rithmetic degrees?"
+  definition: "Minus the logarithm of the covolume of a normed lattice."
+  anchor: d-tg-degree
+- term: "flag"
+  pattern: "[Ff]lags?"
+  definition: "A decreasing family of subspaces, for example the sections that vanish to order at least u."
+  anchor: d-tg-flag
+- term: "joint law"
+  pattern: "[Jj]oint laws?"
+  definition: "The distribution of the pair of levels that two flags give to a random vector of a common adapted basis."
+  anchor: d-tg-flag
+- term: "common quotient"
+  pattern: "[Cc]ommon quotients?"
+  definition: "A finite group determined by either of two evaluations. It is the information that they share."
+  anchor: d-tg-common

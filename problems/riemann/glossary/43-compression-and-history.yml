@@ -1,0 +1,12 @@
+- term: "Lean kernel"
+  pattern: "\\bkernels?\\b"
+  definition: "The small part of a proof assistant that checks every step of a formal proof. If the kernel is correct, everything that it accepts follows from the axioms."
+  anchor: cph-checks
+- term: "rate-distortion"
+  pattern: "\\brate-distortion\\b"
+  definition: "The study of how short a message can be if a certain loss is allowed. Here the message is an explanation, and the receiver is a reader with given knowledge."
+  anchor: d-rh2-rate-distortion
+- term: "trace formula"
+  pattern: "\\btrace formula\\b"
+  definition: "An identity that computes the trace of an operator in two ways, once from its spectrum and once from geometry or arithmetic."
+  anchor: cph-masullo

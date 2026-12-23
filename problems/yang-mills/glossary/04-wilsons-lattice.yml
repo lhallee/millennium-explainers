@@ -1,0 +1,29 @@
+- term: plaquette
+  pattern: '(?<!one-)plaquettes?'
+  definition: 'A smallest square of the lattice, bounded by four edges.'
+  anchor: d-wl-measure
+
+- term: Haar measure
+  pattern: 'Haar measures?'
+  definition: 'The unique probability measure on a compact group that is unchanged when the group is multiplied by a fixed element.'
+  anchor: wl-measure
+
+- term: bare coupling
+  pattern: 'bare couplings?'
+  definition: 'The coupling g_0 written in the lattice weight, which acts at the scale of one lattice step. On this page beta = 1/g_0^2.'
+  anchor: d-wl-measure
+
+- term: Wilson loop
+  pattern: 'Wilson loops?'
+  definition: 'The real part of the normalized trace of the holonomy around a closed path. It is gauge invariant.'
+  anchor: d-wl-loop
+
+- term: lattice spacing
+  pattern: 'lattice spacings?'
+  definition: 'The distance a between neighboring sites of the lattice.'
+  anchor: wl-measure
+
+- term: one-plaquette model
+  pattern: 'one-plaquette model'
+  definition: 'The exactly solvable distribution of the angle of a single SU(2) plaquette. It is a picture used on this page and not an estimate for the four-dimensional theory.'
+  anchor: d-wl-one-plaquette

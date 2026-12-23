@@ -1,0 +1,29 @@
+- term: three-sphere
+  pattern: "three-spheres?"
+  definition: The set of points at distance 1 from the origin of four-dimensional space. It is a closed three-dimensional manifold, equal to two solid balls glued along their boundary spheres.
+  anchor: d-ts-sphere
+
+- term: Hopf circles
+  pattern: "Hopf circles?"
+  definition: The circles in the three-sphere traced by multiplying both complex coordinates by the same unit complex number. They fill the sphere, and any two are linked once.
+  anchor: t-ts-hopf-linking
+
+- term: perfect group
+  pattern: "perfect (fundamental )?group"
+  definition: A group equal to its own commutator subgroup, so that it becomes trivial when made commutative.
+  anchor: s-ts-false-theorem
+
+- term: Poincare homology sphere
+  pattern: "Poincare homology sphere"
+  definition: The space of all positions of a regular icosahedron inscribed in a sphere. It has the homology of the three-sphere, but its fundamental group has order 120.
+  anchor: d-ts-homology-sphere
+
+- term: homotopy equivalence
+  pattern: "homotopy equivalences?|homotopy equivalent"
+  definition: A map that has an inverse up to continuous deformation. It is weaker than a homeomorphism, and a point is homotopy equivalent to all of flat space.
+  anchor: d-ts-homotopy-sphere
+
+- term: homotopy sphere
+  pattern: "homotopy (n-)?spheres?"
+  definition: A closed manifold that is homotopy equivalent to the sphere of the same dimension. In dimension 3 this is the same as closed and simply connected.
+  anchor: d-ts-homotopy-sphere

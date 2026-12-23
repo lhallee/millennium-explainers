@@ -1,0 +1,14 @@
+- term: wave packet
+  pattern: "wave packets?"
+  definition: 'A rapid oscillation inside a smooth envelope. At frequency $k$ its velocity can be small while its gradient is large.'
+  anchor: euler-packet
+
+- term: pressure Hessian
+  pattern: "pressure Hessian"
+  definition: 'The matrix of second derivatives of the pressure. A large positive eigenvalue pulls neighboring particles back together and works against stretching.'
+  anchor: euler-pressure
+
+- term: maximal time
+  pattern: "maximal time"
+  definition: 'The end $T_*$ of the longest time interval on which the smooth solution exists.'
+  anchor: t-euler-blowup

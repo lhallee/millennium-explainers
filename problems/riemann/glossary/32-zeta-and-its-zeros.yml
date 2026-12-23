@@ -1,0 +1,24 @@
+- term: "Euler product"
+  pattern: "Euler products?"
+  definition: "The formula that writes zeta, or an L-function, as a product with one factor for each prime. It holds for real part larger than 1."
+  anchor: t-rh2-euler
+
+- term: "analytic continuation"
+  pattern: "analytic continuation"
+  definition: "The extension of an analytic function beyond the region where its first formula converges. There is at most one such extension to a given connected region."
+  anchor: t-rh2-continuation
+
+- term: "functional equation"
+  pattern: "functional equation"
+  definition: "The symmetry that relates the values of zeta at s and at 1 - s."
+  anchor: t-rh2-continuation
+
+- term: "nontrivial zero"
+  pattern: "nontrivial zeros?"
+  definition: "A zero of zeta with real part between 0 and 1. The other zeros are the negative even integers."
+  anchor: zaz-strip
+
+- term: "critical line"
+  pattern: "critical line"
+  definition: "The line of complex numbers with real part 1/2, on which the hypothesis places every nontrivial zero."
+  anchor: t-rh2-statement

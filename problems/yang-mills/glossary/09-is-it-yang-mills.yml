@@ -1,0 +1,19 @@
+- term: trace anomaly
+  pattern: 'trace anomal(?:y|ies)'
+  definition: 'The nonzero trace of the stress tensor in a quantum theory whose classical version has no length scale.'
+  anchor: iy-trace
+
+- term: operator product expansion
+  pattern: 'operator product expansions?'
+  definition: 'A rule that replaces two nearby fields by a sum of single local fields with coefficients depending on the separation.'
+  anchor: iy-ope
+
+- term: Lean kernel
+  pattern: 'Lean kernel|kernel'
+  definition: 'The small program that accepts a formal proof only when every step follows from the definitions and the permitted axioms.'
+  anchor: iy-lean
+
+- term: Comparator
+  pattern: 'Comparator'
+  definition: 'A tool that checks that a formal proof establishes a separately written statement.'
+  anchor: iy-lean

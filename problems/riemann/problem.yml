@@ -1,48 +1,42 @@
 id: riemann
 title: The Riemann Hypothesis
-subtitle: From counting primes to the two proofs of 2026, step by step
+subtitle: One covolume squeezed from both sides
 lede: >-
-  The Riemann Hypothesis says that the primes are spread as evenly as they can be. This page starts from
-  counting primes and ends with the two proofs released on 2026-11-20: a trace formula on the idele class
-  group, and a descendant of Stepanov's method over the integers. Every step comes with the reason it is
-  taken.
+  The Riemann Hypothesis says that the primes are spread as evenly as they can be. This page follows one proof of
+  it, in the compressed form that people can hold in their heads. A single positive number, the covolume of a
+  lattice of theta functions, is bounded above by Hadamard's inequality and below by the product formula. The two
+  main terms agree exactly, so they cancel, and what is left bounds the error in counting primes. A chain of
+  $m \approx \sqrt x$ theta lifts divides that error by $m$, and $1/m = x^{-1/2}$ is the one half in the
+  hypothesis.
 sources:
-  - key: masullo
-    read: 2026-11-20
+  - key: grh-lean
+    read: 2026-11-26
+  - key: zhou-2026
+    read: 2026-12-22
+  - key: rubinstein-2026
+    read: 2026-12-22
   - key: alpoge-note
     read: 2026-11-20
   - key: alpoge-lean
     read: 2026-11-20
+  - key: masullo
+    read: 2026-11-20
 parts:
-  - The question
-  - The hinge and the model
-  - "Route one: a trace formula on the idele class group"
-  - "Route two: Stepanov's method over the integers"
-  - Two proofs, one theorem
+  - The question and the classical hinge
+  - The function-field blueprint and the windowed endgame
+  - "The compressed proof: one covolume squeezed from both sides"
+  - Proof compression, verification, and historical context
 chapters:
-  - 01-counting-primes
-  - 02-euler-product
-  - 03-complex-toolkit
-  - 04-zeta-continued
-  - 05-zeros
-  - 06-explicit-formula
-  - 07-what-rh-says
-  - 08-weil-positivity
-  - 09-function-fields
-  - 10-stepanov
-  - 11-adeles
-  - 12-tate-theta
-  - 13-primes-as-circles
-  - 14-strip-topology
-  - 15-cutting-the-kernel
-  - 16-trace-formula
-  - 17-trace-to-grh
-  - 18-route-a-plan
-  - 19-landau-endgame
-  - 20-definite-forms
-  - 21-multiplicity-from-lifts
-  - 22-integrality-and-galois
-  - 23-cohomology-window
-  - 24-inputs-and-assembly
-  - 25-route-a-compressed
-  - 25-two-proofs
+  - 31-the-error-in-counting-primes
+  - 32-zeta-and-its-zeros
+  - 33-one-side-is-enough
+  - 34-stepanov-over-finite-fields
+  - 35-landau-endgame-in-windows
+  - 36-one-integer-two-sizes
+  - 37-the-squeeze
+  - 38-spaces-lattices-theta
+  - 39-derivatives-that-count-primes
+  - 40-the-chain-of-lifts
+  - 41-integral-forms-are-long
+  - 42-cancellation-and-assembly
+  - 43-compression-and-history

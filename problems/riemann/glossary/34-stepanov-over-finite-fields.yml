@@ -1,0 +1,19 @@
+- term: "Frobenius map"
+  pattern: "Frobenius map"
+  definition: "The map that raises every coordinate to the power q. Its fixed points are the points with coordinates in the field with q elements."
+  anchor: sbp-frobenius
+
+- term: "genus"
+  pattern: "genus"
+  definition: "A nonnegative integer that measures the complexity of a curve. It is 0 for a line and 1 for y^2 = cubic with distinct roots."
+  anchor: sbp-dictionary
+
+- term: "order of vanishing"
+  pattern: "orders? of vanishing"
+  definition: "The number of times a function is zero at a point, as for a root of a polynomial counted with multiplicity."
+  anchor: sbp-stepanov
+
+- term: "product formula"
+  pattern: "product formula"
+  definition: "For a nonzero number in a number field, the logarithms of all its absolute values, archimedean and prime, add up to 0. It ties size to divisibility."
+  anchor: sbp-gap

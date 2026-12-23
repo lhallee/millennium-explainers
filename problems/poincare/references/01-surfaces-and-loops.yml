@@ -1,0 +1,12 @@
+# References first used in chapter 1. The page's primary sources are in 00-sources.yml.
+hatcher:
+  authors: A. Hatcher
+  title: Algebraic Topology
+  year: 2002
+  where: Cambridge University Press
+
+massey:
+  authors: W. S. Massey
+  title: "Algebraic Topology: An Introduction"
+  year: 1967
+  where: "Harcourt, Brace and World; reprinted as Springer Graduate Texts in Mathematics 56"

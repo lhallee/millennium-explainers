@@ -1,0 +1,21 @@
+# Terms first defined in chapter 9.
+
+- term: min-max area
+  pattern: "min-max area"
+  definition: For a family of loops that wraps a space, the area of the most expensive spanning film, made as small as possible by the choice of family.
+  anchor: d-fe-area
+
+- term: curve shortening
+  pattern: "curve shortening"
+  definition: The motion of a curve in which each point moves in the direction the curve bends, with speed equal to the curvature.
+  anchor: s-fe-inequality
+
+- term: extinct
+  pattern: "becomes? extinct|finite extinction"
+  definition: A Ricci flow with surgery is extinct when every remaining piece has been recognized and discarded, so that no space is left.
+  anchor: t-fe-extinction
+
+- term: aspherical
+  pattern: "aspherical"
+  definition: A manifold is aspherical if its universal cover is contractible, so that all its higher homotopy groups vanish.
+  anchor: t-fe-extinction

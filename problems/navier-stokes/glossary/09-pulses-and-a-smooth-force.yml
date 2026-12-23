@@ -1,0 +1,24 @@
+- term: background
+  pattern: "background shear|forced background"
+  definition: 'The collapsing vortex $(u_{\mathrm B},p_{\mathrm B})$ of route one before any waves are added.'
+  anchor: pulse-average
+
+- term: pulse
+  pattern: "pulses?"
+  definition: 'A short-lived wave ring in the annulus of the forced vortex. It grows by taking energy from the shear and dies by viscosity.'
+  anchor: pulse-life
+
+- term: stress cone
+  pattern: "stress cone"
+  definition: 'The wedge of stresses $c_1v_1+c_2v_2$ with $c_1,c_2>0$ that two families of pulses can carry.'
+  anchor: t-pulse-cone
+
+- term: correction cycle
+  pattern: "correction cycle"
+  definition: 'Four operations, repeated without end, that improve the bound on the residual of the forced flow by a fixed power of $q$ in each round.'
+  anchor: pulse-cycle
+
+- term: Comparator
+  pattern: "Comparator"
+  definition: 'A tool that checks that a Lean solution proves exactly the theorems stated in a separate challenge file and uses only permitted axioms.'
+  anchor: pulse-lean

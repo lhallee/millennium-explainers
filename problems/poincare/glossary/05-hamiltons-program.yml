@@ -1,0 +1,44 @@
+- term: uniformization
+  pattern: "uniformization"
+  definition: The theorem that every metric on a closed surface can be rescaled, point by point, to one of constant curvature.
+  anchor: t-hp-surfaces
+
+- term: normalized flow
+  pattern: "normalized flow"
+  definition: Ricci flow on a surface with a rescaling added at each moment, so that the total area stays fixed.
+  anchor: eq-hp-normalized
+
+- term: pinching
+  pattern: "pinching (estimate|inequality)"
+  definition: An estimate that bounds how far apart the curvatures in different directions can be at one point.
+  anchor: t-hp-positive-ricci
+
+- term: neckpinch
+  pattern: "neckpinch(es)?"
+  definition: A singularity in which a tube with a two-sphere as cross-section closes at its waist while the parts on both sides survive.
+  anchor: s-hp-neckpinch
+
+- term: blow-up limit
+  pattern: "blow-up limits?"
+  definition: The limit of a sequence of flows magnified around points where curvature goes to infinity, each scaled so that the curvature at its base point is 1.
+  anchor: d-hp-blow-up
+
+- term: ancient solution
+  pattern: "ancient (solutions?|flows?)"
+  definition: A Ricci flow that has existed for all negative times. Every blow-up limit is one.
+  anchor: d-hp-blow-up
+
+- term: injectivity radius
+  pattern: "injectivity radius"
+  definition: The largest radius up to which geodesics leaving a point do not meet again. It is small on a thin tube, even a flat one.
+  anchor: t-hp-compactness
+
+- term: cigar
+  pattern: "cigar"
+  definition: Hamilton's rotationally symmetric metric on the plane, capped at one end and close to a cylinder of circumference 2 pi at the other. It moves under Ricci flow without changing shape.
+  anchor: t-hp-cigar
+
+- term: steady soliton
+  pattern: "steady solitons?"
+  definition: A solution of Ricci flow that changes only by moving points around, so that its shape and size stay the same.
+  anchor: t-hp-cigar

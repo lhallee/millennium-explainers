@@ -1,0 +1,10 @@
+strassen1987:
+  authors: "V. Strassen"
+  title: "Relative bilinear complexity and matrix multiplication"
+  year: 1987
+  where: "J. reine angew. Math. 375/376, 406-443"
+strassen1988:
+  authors: "V. Strassen"
+  title: "The asymptotic spectrum of tensors"
+  year: 1988
+  where: "J. reine angew. Math. 384, 102-152"

@@ -465,12 +465,77 @@ figcaption { font-size: 0.86rem; color: var(--muted); display: grid; gap: 6px; m
   .page-head { padding-right: 2.8rem; }
 }
 
-/* Landing page. */
-.landing { max-width: 70rem; }
-.problem-list { list-style: none; padding: 0; margin: 30px 0 0; display: grid; gap: 12px; }
-.problem-list a { display: grid; gap: 4px; padding: 16px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; text-decoration: none; color: var(--ink); }
-.problem-list a:hover { border-color: var(--a); }
-.problem-list span { color: var(--muted); font-size: 0.9rem; }
+/* Landing page. Every rule is scoped under body.landing, so no explainer page matches any of them. The light theme is
+   warm paper, the tone of the figure stage; the dark theme is the shared slate. */
+.landing { --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif; }
+:root:not([data-theme="dark"]) .landing { --bg: #f6f3ec; --surface: #fffdf9; --line: #e0d9cb; --muted: #5f625f; --viz-stage: #fbf8f1; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .landing { --bg: #0f151b; --surface: #172029; --line: #2a3541; --muted: #9eabb8; --viz-stage: #0c1016; }
+}
+.landing .wrap { max-width: 74rem; padding-block: clamp(32px, 5vw, 64px) 40px; }
+.landing .page-head { max-width: none; gap: 12px; }
+.landing h1, .landing h2, .landing h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.01em; }
+.landing h1 { font-size: clamp(1.8rem, 1.2rem + 2.4vw, 2.8rem); line-height: 1.12; }
+.landing .subtitle { font-family: var(--body); font-size: 1.05rem; max-width: 44rem; text-wrap: pretty; }
+.landing .landing-date { font-size: 0.82rem; color: var(--muted); }
+
+.landing .problem-list { list-style: none; margin: clamp(26px, 3.4vw, 42px) 0 0; padding: 0; display: grid; gap: 20px;
+  grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.landing .problem-list > li { grid-column: span 2; display: grid; min-width: 0; }
+.landing .problem-list > li:nth-child(-n+2) { grid-column: span 3; }
+.landing .landing-card { display: flex; flex-direction: column; min-width: 0; overflow: hidden; background: var(--surface); color: var(--ink);
+  border: 1px solid var(--line); border-radius: 12px; text-decoration: none; transition: border-color .18s, box-shadow .18s; }
+.landing .landing-card:hover { border-color: var(--hue); box-shadow: 0 8px 26px -12px rgb(0 0 0 / .28); }
+.landing .landing-card:focus-visible { outline-color: var(--hue); }
+.landing .landing-gold { --hue: var(--viz-gold); }
+.landing .landing-blue { --hue: var(--viz-blue); }
+.landing .landing-teal { --hue: var(--viz-teal); }
+.landing .landing-violet { --hue: var(--viz-violet); }
+.landing .landing-red { --hue: var(--viz-red); }
+
+.landing .landing-art { display: block; width: 100%; height: clamp(150px, 15vw, 190px); padding: 14px 12px; background: var(--viz-stage);
+  border-bottom: 1px solid var(--line); fill: none; stroke: var(--hue); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.landing .landing-art .k { stroke-width: 2.2; }
+.landing .landing-art .q { stroke: var(--viz-muted); stroke-width: 1; opacity: .5; }
+.landing .landing-art .d { stroke-dasharray: 3 4; }
+.landing .landing-art .w { fill: var(--hue); fill-opacity: .13; stroke: none; }
+.landing .landing-art .f { fill: var(--hue); stroke: var(--viz-stage); stroke-width: 1.2; }
+.landing .landing-art .m { fill: var(--viz-muted); stroke: none; opacity: .6; }
+.landing .landing-art .o { fill: var(--viz-stage); stroke-width: 2; }
+
+.landing .landing-text { display: flex; flex-direction: column; align-items: flex-start; flex: 1; gap: 8px; padding: 16px 18px; }
+.landing .landing-text h2 { font-size: 1.38rem; margin-top: 4px; }
+.landing .landing-sub { color: var(--muted); font-size: 0.94rem; line-height: 1.5; text-wrap: pretty; }
+.landing .landing-meta { margin-top: auto; padding-top: 10px; font-size: 0.72rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+/* The mark is a disc filled as far as the prize question is settled: full, half, or empty. */
+.landing .status-pill { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; padding: 3px 9px 3px 7px; border-radius: 999px;
+  font-size: 0.72rem; line-height: 1.4; font-weight: 600; color: color-mix(in srgb, var(--hue, var(--muted)) 88%, var(--ink));
+  background: color-mix(in srgb, var(--hue, var(--muted)) 9%, transparent); }
+.landing .status-mark { flex: none; width: 0.68rem; height: 0.68rem; border: 1.5px solid currentColor; border-radius: 50%; }
+.landing .status-full { background: currentColor; }
+.landing .status-half { background: linear-gradient(to right, currentColor 50%, transparent 50%); }
+
+.landing .open-problems { margin-top: clamp(34px, 4.4vw, 54px); padding-top: 24px; border-top: 1px solid var(--line); }
+.landing .open-problems > h2 { font-size: 1.38rem; }
+.landing .open-problems-list { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 20px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.landing .open-problems-list > li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; align-content: start; gap: 8px 12px;
+  padding: 16px 20px 18px; border: 1px dashed color-mix(in srgb, var(--muted) 45%, transparent); border-radius: 12px; }
+.landing .open-problems-list h3 { font-size: 1.16rem; }
+.landing .open-problems-list p { grid-column: 1 / -1; color: var(--muted); font-size: 0.9rem; line-height: 1.55; text-wrap: pretty; }
+.landing .landing-nb { white-space: nowrap; }
+
+.landing .landing-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; margin-top: 36px; font-size: 0.8rem; color: var(--muted); }
+
+@media (max-width: 960px) {
+  .landing .problem-list > li, .landing .problem-list > li:nth-child(-n+2) { grid-column: span 3; }
+  .landing .problem-list > li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+@media (max-width: 640px) {
+  .landing .problem-list, .landing .open-problems-list { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .landing .problem-list > li:nth-child(n) { grid-column: auto; }
+  .landing .landing-text { padding-inline: 16px; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }

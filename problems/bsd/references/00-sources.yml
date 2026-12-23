@@ -1,0 +1,260 @@
+# The page's bibliography. Owned by the main session. Any chapter file that repeats one of these keys must
+# repeat the entry exactly.
+#
+# Part one: sources read for this page. Part two: Lean scope documents. Part three: classics, whose details are
+# copied from the reference lists of the papers in part one. The verification log is in
+# 12-verification-and-frontier.yml.
+
+# ---------------------------------------------------------------- Part one: the statement and the 2026 papers
+wiles-clay:
+  authors: A. Wiles
+  title: The Birch and Swinnerton-Dyer Conjecture
+  year: 2006
+  where: "The Millennium Prize Problems, Clay Mathematics Institute and American Mathematical Society, pp. 31-41. Official problem description, 5 pages in the web edition, read 2026-12-22"
+
+openai-bsd:
+  authors: OpenAI
+  title: On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q
+  year: 2026
+  where: OpenAI Math Release preprint, 2026-12-19, 896 pages, read 2026-12-22
+  url: https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf
+
+openai-sha:
+  authors: OpenAI
+  title: Finiteness of Tate-Shafarevich groups of abelian varieties over number fields
+  year: 2026
+  where: OpenAI Math Release preprint, 2026-12-19, 606 pages, read 2026-12-22
+  url: https://github.com/openai/math/blob/main/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/paper.pdf
+
+openai-elliptic-rh:
+  authors: OpenAI
+  title: The Riemann hypothesis for elliptic curves over Q and their symmetric powers
+  year: 2026
+  where: OpenAI Math Release preprint, 2026-12-19, 988 pages, read 2026-12-22
+  url: https://github.com/openai/math/blob/main/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf
+
+openai-tate:
+  authors: OpenAI
+  title: The Tate conjecture for divisors in positive characteristic
+  year: 2026
+  where: OpenAI Math Release preprint, 2026-12-19, 79 pages, read 2026-12-22
+  url: https://github.com/openai/math/blob/main/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf
+
+openai-atg:
+  authors: OpenAI
+  title: Arithmetic tensor geometry
+  year: 2026
+  where: OpenAI Math Release preprint, release edition 2026-12-11, title page dated 2026-12-09, 104 pages, read 2026-12-22
+  url: https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf
+
+openai-etg:
+  authors: OpenAI
+  title: Euclidean geometry in the asymptotic spectrum of tensors
+  year: 2026
+  where: OpenAI Math Release preprint, 2026-11-24, 86 pages, read 2026-12-22
+  url: https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf
+
+openai-low-corank:
+  authors: OpenAI
+  title: Exact Birch-Swinnerton-Dyer Formula from Low Selmer Corank
+  year: 2026
+  where: OpenAI Math Release preprint, 2026-10-07, 94 pages, read 2026-12-22
+  url: https://github.com/openai/math/blob/main/preprints/Exact-Birch-Swinnerton-Dyer-Formula-from-Low-Selmer-Corank-October-7-2026/exact-bsd-low-selmer-corank.pdf
+
+# Cited by the papers above as inputs. Not read for this page.
+openai-selmer-converse:
+  authors: OpenAI
+  title: The Selmer converse for elliptic curves at every prime
+  year: 2026
+  where: OpenAI Math Release preprint, 2026-10-07. Known here only through its citations
+
+openai-adelic:
+  authors: OpenAI
+  title: Simultaneous adelic comparison and arithmetic tensor geometry
+  year: 2026
+  where: OpenAI Math Release preprint, 2026-12-14. Known here only through its citations
+
+openai-dedekind-erh:
+  authors: OpenAI
+  title: The extended Riemann hypothesis for Dedekind zeta functions
+  year: 2026
+  where: OpenAI Math Release preprint, 2026-12-11. Known here only through its citations
+
+# ------------------------------------------------------------------------------- Part two: Lean scope documents
+openai-lean-386:
+  authors: OpenAI
+  title: The Birch and Swinnerton-Dyer rank conjecture and Tate-Shafarevich groups (Lean scope note, family 386)
+  year: 2026
+  where: "Repository openai/math, lean/docs/386.md at commit 25d68c0, read 2026-12-22"
+  url: https://github.com/openai/math/blob/main/lean/docs/386.md
+
+openai-lean-382:
+  authors: OpenAI
+  title: Lean scope note for family 382, which includes Arithmetic tensor geometry
+  year: 2026
+  where: "Repository openai/math, lean/docs/382.md at commit 25d68c0, read 2026-12-22"
+  url: https://github.com/openai/math/blob/main/lean/docs/382.md
+
+openai-lean-379:
+  authors: OpenAI
+  title: Lean scope note for family 379, which includes Euclidean geometry in the asymptotic spectrum of tensors
+  year: 2026
+  where: "Repository openai/math, lean/docs/379.md at commit 25d68c0, read 2026-12-22"
+  url: https://github.com/openai/math/blob/main/lean/docs/379.md
+
+# -------------------------------------------------------------------------------------------- Part three: classics
+birch-sd1963:
+  authors: B. J. Birch and H. P. F. Swinnerton-Dyer
+  title: Notes on elliptic curves. I
+  year: 1963
+  where: J. reine angew. Math. 212, 7-25
+
+birch-sd1965:
+  authors: B. J. Birch and H. P. F. Swinnerton-Dyer
+  title: Notes on elliptic curves. II
+  year: 1965
+  where: J. reine angew. Math. 218, 79-108
+
+mordell1922:
+  authors: L. J. Mordell
+  title: On the rational solutions of the indeterminate equations of the third and fourth degrees
+  year: 1922
+  where: Proc. Cambridge Philos. Soc. 21, 179-192
+
+weil1929:
+  authors: A. Weil
+  title: L'arithmétique sur les courbes algébriques
+  year: 1929
+  where: Acta Math. 52, 281-315
+
+hasse1936:
+  authors: H. Hasse
+  title: Zur Theorie der abstrakten elliptischen Funktionenkörper III
+  year: 1936
+  where: J. reine angew. Math. 175, 193-208
+
+tate1966:
+  authors: J. Tate
+  title: On the conjectures of Birch and Swinnerton-Dyer and a geometric analog
+  year: 1966
+  where: Séminaire Bourbaki 1965/66, exposé 306
+
+tate1974:
+  authors: J. T. Tate
+  title: The arithmetic of elliptic curves
+  year: 1974
+  where: Invent. Math. 23, 179-206
+
+coates-wiles1977:
+  authors: J. Coates and A. Wiles
+  title: On the conjecture of Birch and Swinnerton-Dyer
+  year: 1977
+  where: Invent. Math. 39, 223-251
+
+goldfeld1982:
+  authors: D. Goldfeld
+  title: Sur les produits partiels eulériens attachés aux courbes elliptiques
+  year: 1982
+  where: C. R. Acad. Sci. Paris 294, 471-474
+
+tunnell1983:
+  authors: J. B. Tunnell
+  title: A classical Diophantine problem and modular forms of weight 3/2
+  year: 1983
+  where: Invent. Math. 72, 323-334
+
+gross-zagier1986:
+  authors: B. H. Gross and D. B. Zagier
+  title: Heegner points and derivatives of L-series
+  year: 1986
+  where: Invent. Math. 84, 225-320
+
+elkies1987:
+  authors: N. D. Elkies
+  title: The existence of infinitely many supersingular primes for every elliptic curve over Q
+  year: 1987
+  where: Invent. Math. 89, 561-567
+
+rubin1987:
+  authors: K. Rubin
+  title: Tate-Shafarevich groups and L-functions of elliptic curves with complex multiplication
+  year: 1987
+  where: Invent. Math. 89, 527-559
+
+kolyvagin1989:
+  authors: V. A. Kolyvagin
+  title: "Finiteness of E(Q) and Sha(E,Q) for a subclass of Weil curves"
+  year: 1989
+  where: Math. USSR Izvestiya 32, 523-541
+
+kolyvagin1990:
+  authors: V. A. Kolyvagin
+  title: Euler systems
+  year: 1990
+  where: The Grothendieck Festschrift II, Progress in Mathematics 87, Birkhäuser, 435-483
+
+bump-friedberg-hoffstein1990:
+  authors: D. Bump, S. Friedberg, and J. Hoffstein
+  title: Nonvanishing theorems for L-functions of modular forms and their derivatives
+  year: 1990
+  where: Invent. Math. 102, 543-618
+
+murty-murty1991:
+  authors: M. R. Murty and V. K. Murty
+  title: Mean values of derivatives of modular L-series
+  year: 1991
+  where: Annals of Math. 133, 447-475
+
+wiles1995:
+  authors: A. Wiles
+  title: Modular elliptic curves and Fermat's Last Theorem
+  year: 1995
+  where: Annals of Math. 141, 443-551
+
+taylor-wiles1995:
+  authors: R. Taylor and A. Wiles
+  title: Ring-theoretic properties of certain Hecke algebras
+  year: 1995
+  where: Annals of Math. 141, 553-572
+
+bcdt2001:
+  authors: C. Breuil, B. Conrad, F. Diamond, and R. Taylor
+  title: "On the modularity of elliptic curves over Q: wild 3-adic exercises"
+  year: 2001
+  where: J. Amer. Math. Soc. 14, 843-939
+
+kato2004:
+  authors: K. Kato
+  title: p-adic Hodge theory and values of zeta functions of modular forms
+  year: 2004
+  where: Astérisque 295, 117-290
+
+silverman2009:
+  authors: J. H. Silverman
+  title: The Arithmetic of Elliptic Curves
+  year: 2009
+  where: Second edition, Graduate Texts in Mathematics 106, Springer
+
+silverman1994:
+  authors: J. H. Silverman
+  title: Advanced Topics in the Arithmetic of Elliptic Curves
+  year: 1994
+  where: Graduate Texts in Mathematics 151, Springer
+
+dokchitser2011:
+  authors: T. Dokchitser and V. Dokchitser
+  title: Root numbers and parity of ranks of elliptic curves
+  year: 2011
+  where: J. reine angew. Math. 658, 39-64
+
+zhang2014:
+  authors: W. Zhang
+  title: Selmer groups and the indivisibility of Heegner points
+  year: 2014
+  where: Cambridge J. Math. 2, 191-253
+
+skinner2020:
+  authors: C. Skinner
+  title: A converse to a theorem of Gross, Zagier, and Kolyvagin
+  year: 2020
+  where: Annals of Math. 191, 329-354

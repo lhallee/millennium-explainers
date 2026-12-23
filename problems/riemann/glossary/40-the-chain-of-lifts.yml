@@ -1,0 +1,12 @@
+- term: seesaw identity
+  pattern: "seesaw identit(?:y|ies)"
+  definition: The Fubini-type identity equating a Poincaré series followed by the $Y$-chain theta lift with a constant $c_{\mathrm{ss}}$ times a composite lift along the $X$-chain restricted to $Y_m$, with the same $c_{\mathrm{ss}} \ne 0$ for every twist.
+  anchor: t-rh2-seesaw
+- term: composite lift
+  pattern: "composite lifts?"
+  definition: A finite linear combination of chains of $m$ theta lifts $X_0 \to \dots \to X_m$ restricted to the codimension-$1$ subspace $Y_m$, whose size and divisibility can be bounded directly.
+  anchor: lch-short
+- term: greedy selection
+  pattern: "greedy (?:selection|choice)"
+  definition: Building a spanning set iteratively by choosing at each step the translate of the Poincaré series with the largest projection onto the uncovered orthogonal complement.
+  anchor: lch-enough

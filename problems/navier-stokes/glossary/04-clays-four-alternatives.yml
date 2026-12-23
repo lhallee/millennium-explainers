@@ -1,0 +1,14 @@
+- term: torus
+  pattern: "torus"
+  definition: 'The box $\TT^3=\RR^3/\ZZ^3$ with opposite faces glued. A flow on it is a flow on $\RR^3$ that repeats with period one in each coordinate.'
+  anchor: clay-conditions
+
+- term: Clay alternatives
+  pattern: "four alternatives"
+  definition: The statements (A), (B), (C), and (D) of the prize problem. The first two assert smoothness of all unforced flows, and the last two assert breakdown of some flow with a smooth force allowed.
+  anchor: t-clay-four
+
+- term: Gronwall's inequality
+  pattern: "Gronwall's inequality"
+  definition: 'If $y''\le g(t)\,y$, then $y(t)\le y(0)\exp\int_0^tg$. A quantity that starts at zero stays at zero.'
+  anchor: clay-breakdown

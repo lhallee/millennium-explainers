@@ -4,6 +4,42 @@ The page's sources do not contain these. Each was introduced by a writer to expl
 so that a reader can tell our exposition from the sources' mathematics. The main session keeps this file from
 the writers' reports.
 
+## The compressed page, chapters 31 to 43 (added 2026-12-22)
+
+These are the choices of the re-architecture. The sections after this one record the retired chapters 01 to 26.
+
+**Choices of structure**
+
+- One proof carries the page. The old page gave Masullo's draft and Alpöge's proof equal room. Now the draft has one section of chapter 43, because the page explains a proof that the reader can follow to its end.
+- The names "Route A" and "Route M" are retired. The page says "the proof" and "Masullo's draft".
+- The page follows the design of `grh-lean`, with one auxiliary prime, and uses the Rubinstein guide for the classical side and for numbers. The two designs differ, and the page does not mix them.
+- The seven boxes are from `zhou-2026`. Their spread over chapters 37 to 42 and the order of the chapters are ours.
+- The four parts, the chapter titles, and the short names of the theorems in our cards are ours, except "Short forms", "Enough forms", and "Integral forms are long", which are the sources'.
+
+**Analogies and pictures**
+
+- "One covolume squeezed from both sides" adapts the rewrite's "One covolume, corrected by an index, is bounded from both sides". The press with a floor, a ceiling, and a gap is ours.
+- The integral vectors in a box (chapter 37) are a toy for Hadamard against the product formula.
+- "One integer, two sizes", "Chebyshev's budget", and the ladder from Chebyshev to Stepanov to this proof. The rewrite names the lineage, and the budget is our word.
+- "Three defects of the factorial" adapts the guide's defects D1 to D3. The wording is ours.
+- "Ramps in place of floors" is our name for the change from $\lfloor n/r\rfloor$ to $(y/\nu - \kappa)_+$.
+- Zeros as a chorus, the wall that Landau's lemma stops, the balance beam for the product formula, the tower that drops one token per lift, the sphere that fills with light, and the ledger of twin slabs.
+- The proof of Stepanov's bound as a trade between $q/\mu$ and $g\mu$ keeps the shape of the real budget and drops its constants.
+- The curve with costs $x/m$ and $m$ is a model of the choice of $m$. In the proof the limit on $m$ comes from two size checks inside Theorem 4, and the page says so beside the figure. The $m^2$ variant that would give $2/3$ is from the guide.
+- "The one half is one over the length of the chain" restates "the saving x^(-1/2) is 1/m" from the compact edition.
+
+**Choices of notation**
+
+- $N_0$, $n_E$, $\mathsf M$, $\mathsf N$, $\mathsf d$, $\Rem$, $\covol$, and $\idx$ replace the code's `k`, `f`, `M`, `N`, `d`, `rem`, covolume, and index, to keep one meaning per symbol.
+- $\alpha$ is the abscissa in the criterion (the code writes `β`), because $\beta$ is the real part of a zero. In chapter 41 $\alpha$ is a nonzero number of a field, introduced there and used only there.
+- $\gamma_E$ is Euler's constant, and $\mu$ is the order of vanishing.
+- Teal means zeros in Parts I and II and the lattice in Part III. The two never share a figure.
+
+**Editorial positions**
+
+- The page presents the proof as correct (Logan's decision of 2026-11-20) and reports the checks with their sources in chapter 43. Claims about reviewers that have no source file are listed in `source-digest.md`, section 7, and stay off the page.
+- "About 220 to 1" is used only for the compact edition. The readable edition is about 57 to 1.
+
 ## Chapter 1, counting primes
 
 - The coin-flip picture for a square-root sized error.

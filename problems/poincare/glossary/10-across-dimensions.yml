@@ -1,0 +1,31 @@
+# Terms first defined in chapter 10.
+
+- term: exotic sphere
+  pattern: "exotic (\\w+-)?spheres?"
+  definition: A smooth manifold that is homeomorphic to a sphere but not diffeomorphic to it.
+  anchor: d-ad-questions
+
+- term: h-cobordism theorem
+  pattern: "h-cobordism theorem"
+  definition: Smale's theorem that a simply connected manifold of dimension at least 6 with two boundary parts, which contracts onto each of them, is a product with an interval.
+  anchor: s-ad-high
+
+- term: Khovanov homology
+  pattern: "Khovanov homology"
+  definition: A combinatorial invariant that attaches vector spaces to knots and links, and linear maps to surfaces between them.
+  anchor: t-ad-khovanov
+
+- term: skein lasagna module
+  pattern: "skein lasagna modules?"
+  definition: An invariant of a smooth 4-manifold whose elements are surfaces in it, taken up to relations that come from Khovanov homology.
+  anchor: t-ad-khovanov
+
+- term: Yamabe invariant
+  pattern: "Yamabe invariants?"
+  definition: A number that measures how positive the total scalar curvature of a manifold can be made, after size and conformal changes are taken into account.
+  anchor: d-ad-yamabe
+
+- term: monoid
+  pattern: "monoids?"
+  definition: A set with an associative addition and a zero element, in which inverses need not exist.
+  anchor: t-ad-monoid

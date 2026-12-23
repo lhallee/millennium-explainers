@@ -1,0 +1,24 @@
+# References first used in chapter 3.
+milnor-hcob:
+  authors: J. Milnor
+  title: Lectures on the h-Cobordism Theorem
+  year: 1965
+  where: "Notes by L. Siebenmann and J. Sondow, Princeton Mathematical Notes, Princeton University Press"
+
+papakyriakopoulos:
+  authors: C. D. Papakyriakopoulos
+  title: On Dehn's lemma and the asphericity of knots
+  year: 1957
+  where: Annals of Mathematics 66, 1-26
+
+whitehead-1935:
+  authors: J. H. C. Whitehead
+  title: A certain open manifold whose group is unity
+  year: 1935
+  where: Quarterly Journal of Mathematics 6, 268-279
+
+kneser-1929:
+  authors: H. Kneser
+  title: Geschlossene Flaechen in dreidimensionalen Mannigfaltigkeiten
+  year: 1929
+  where: Jahresbericht der Deutschen Mathematiker-Vereinigung 38, 248-260

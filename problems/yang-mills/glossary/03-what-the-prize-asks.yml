@@ -1,0 +1,19 @@
+- term: mass gap
+  pattern: 'mass gaps?'
+  definition: 'An interval (0, Delta) with Delta > 0 that contains no energy of the theory, so every excitation of the vacuum costs at least Delta. It is open for four-dimensional Yang-Mills theory.'
+  anchor: t-wp-decay
+
+- term: compactness
+  pattern: 'compactness'
+  definition: 'The principle that a suitably bounded sequence has a convergent subsequence. It does not say that the whole sequence converges or that the limit is unique.'
+  anchor: wp-compactness
+
+- term: subsequence
+  pattern: 'subsequences?|subsequential'
+  definition: 'An infinite selection from a sequence, kept in order. Different subsequences of one sequence can have different limits.'
+  anchor: wp-compactness
+
+- term: confinement
+  pattern: 'confinement'
+  definition: 'The property that isolated charges such as quarks cannot be separated. It is a different statement from the mass gap and is open.'
+  anchor: wp-gap

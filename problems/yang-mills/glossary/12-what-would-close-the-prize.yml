@@ -1,0 +1,9 @@
+- term: glueball
+  pattern: 'glueballs?'
+  definition: 'An expected particle of Yang-Mills theory made only of the gauge field.'
+  anchor: wc-particles
+
+- term: single-particle state
+  pattern: 'single-particle states?'
+  definition: 'A state whose energy and momentum satisfy the relation of one particle with a definite mass.'
+  anchor: wc-particles

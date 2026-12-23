@@ -1,0 +1,9 @@
+- term: angular frequency
+  pattern: 'angular frequenc(?:y|ies)|whole-number frequenc(?:y|ies)'
+  definition: 'The integer that counts how often a Fourier component repeats during one full turn.'
+  anchor: rm-frequencies
+
+- term: narrow configuration
+  pattern: 'narrow configurations?'
+  definition: 'Points whose successive time differences exceed their differences in space.'
+  anchor: d-rm-mn

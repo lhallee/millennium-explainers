@@ -1,0 +1,50 @@
+id: bsd
+title: The Birch and Swinnerton-Dyer Conjecture
+subtitle: From chords on a cubic to the 2026 proof that rank equals order of vanishing
+lede: >-
+  An elliptic curve has two counts: its rational points, and its points modulo each prime. The conjecture of
+  Birch and Swinnerton-Dyer says that the second count knows the size of the first. This page starts from
+  drawing chords on a cubic and ends with the manuscripts released by OpenAI in December 2026, which prove the
+  rank equality for every elliptic curve over the rationals. It also marks what they leave open: the formula
+  for the leading coefficient when the rank is two or more.
+sources:
+  - key: wiles-clay
+    read: 2026-12-22
+  - key: openai-bsd
+    read: 2026-12-22
+  - key: openai-sha
+    read: 2026-12-22
+  - key: openai-elliptic-rh
+    read: 2026-12-22
+  - key: openai-tate
+    read: 2026-12-22
+  - key: openai-atg
+    read: 2026-12-22
+  - key: openai-etg
+    read: 2026-12-22
+  - key: openai-low-corank
+    read: 2026-12-22
+  - key: openai-lean-386
+    read: 2026-12-22
+  - key: openai-lean-382
+    read: 2026-12-22
+  - key: openai-lean-379
+    read: 2026-12-22
+parts:
+  - Elliptic curves and their two counts
+  - The conjecture and the rank-one wall
+  - Arithmetic tensor geometry and the 2026 proof
+  - Verification, function fields, and the leading-term frontier
+chapters:
+  - 01-rational-points
+  - 02-counting-mod-p
+  - 03-l-function
+  - 04-the-conjecture
+  - 05-selmer-and-sha
+  - 06-rank-one-wall
+  - 07-tensor-geometry
+  - 08-elliptic-rh
+  - 09-sha-is-finite
+  - 10-rank-equals-order
+  - 11-function-fields
+  - 12-verification-and-frontier

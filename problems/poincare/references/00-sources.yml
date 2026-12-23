@@ -1,0 +1,223 @@
+# The page's primary sources and standard references. Owned by the main session. Any chapter file that repeats
+# one of these keys must repeat the entry exactly. A url is given only where it was checked on 2026-12-22.
+# Entries whose "where" field says "read" were read for this page. The others are cited as whole works.
+
+# The question
+poincare-1904:
+  authors: H. Poincare
+  title: Cinquieme complement a l'analysis situs
+  year: 1904
+  where: "Rendiconti del Circolo Matematico di Palermo 18, 45-110; reprinted in Oeuvres, volume VI (the question is on p. 498, as cited by Milnor)"
+  url: https://doi.org/10.1007/BF03014091
+
+milnor-clay:
+  authors: J. Milnor
+  title: The Poincare Conjecture
+  year: 2000
+  where: "Official problem description, Clay Mathematics Institute, May 2000, revised June 2004, 8 pages, read 2026-12-22"
+  url: https://www.claymath.org/wp-content/uploads/2022/06/poincare.pdf
+
+# The proof
+perelman-entropy:
+  authors: G. Perelman
+  title: The entropy formula for the Ricci flow and its geometric applications
+  year: 2002
+  where: "arXiv:math/0211159, 11 November 2002, 39 pages, read 2026-12-22"
+  url: https://arxiv.org/abs/math/0211159
+
+perelman-surgery:
+  authors: G. Perelman
+  title: Ricci flow with surgery on three-manifolds
+  year: 2003
+  where: "arXiv:math/0303109, 10 March 2003, 22 pages, read 2026-12-22"
+  url: https://arxiv.org/abs/math/0303109
+
+perelman-extinction:
+  authors: G. Perelman
+  title: Finite extinction time for the solutions to the Ricci flow on certain three-manifolds
+  year: 2003
+  where: "arXiv:math/0307245, 17 July 2003, 7 pages, read 2026-12-22"
+  url: https://arxiv.org/abs/math/0307245
+
+morgan-tian:
+  authors: J. Morgan and G. Tian
+  title: Ricci Flow and the Poincare Conjecture
+  year: 2007
+  where: Clay Mathematics Monographs 3, American Mathematical Society
+  url: https://arxiv.org/abs/math/0607607
+
+kleiner-lott:
+  authors: B. Kleiner and J. Lott
+  title: Notes on Perelman's papers
+  year: 2008
+  where: Geometry and Topology 12, 2587-2855
+  url: https://arxiv.org/abs/math/0605667
+
+colding-minicozzi:
+  authors: T. H. Colding and W. P. Minicozzi II
+  title: Estimates for the extinction time for the Ricci flow on certain 3-manifolds and a question of Perelman
+  year: 2005
+  where: Journal of the American Mathematical Society 18, 561-569
+  url: https://doi.org/10.1090/S0894-0347-05-00486-8
+
+altschuler-grayson:
+  authors: S. J. Altschuler and M. A. Grayson
+  title: Shortening space curves and flow through singularities
+  year: 1992
+  where: Journal of Differential Geometry 35, 283-298
+  url: https://doi.org/10.4310/jdg/1214448076
+
+# Hamilton's program
+hamilton-1982:
+  authors: R. S. Hamilton
+  title: Three-manifolds with positive Ricci curvature
+  year: 1982
+  where: Journal of Differential Geometry 17, 255-306
+  url: https://doi.org/10.4310/jdg/1214436922
+
+hamilton-surfaces:
+  authors: R. S. Hamilton
+  title: The Ricci flow on surfaces
+  year: 1988
+  where: "Mathematics and General Relativity, Contemporary Mathematics 71, 237-262"
+  url: https://doi.org/10.1090/conm/071/954419
+
+hamilton-1995:
+  authors: R. S. Hamilton
+  title: The formation of singularities in the Ricci flow
+  year: 1995
+  where: Surveys in Differential Geometry 2, 7-136
+  url: https://doi.org/10.4310/SDG.1993.v2.n1.a2
+
+hamilton-1997:
+  authors: R. S. Hamilton
+  title: Four-manifolds with positive isotropic curvature
+  year: 1997
+  where: Communications in Analysis and Geometry 5, 1-92
+  url: https://doi.org/10.4310/CAG.1997.v5.n1.a1
+
+hamilton-1999:
+  authors: R. S. Hamilton
+  title: Non-singular solutions of the Ricci flow on three-manifolds
+  year: 1999
+  where: Communications in Analysis and Geometry 7, 695-729
+  url: https://doi.org/10.4310/CAG.1999.v7.n4.a2
+
+ivey-1993:
+  authors: T. Ivey
+  title: Ricci solitons on compact three-manifolds
+  year: 1993
+  where: Differential Geometry and its Applications 3, 301-307
+
+angenent-knopf:
+  authors: S. Angenent and D. Knopf
+  title: "An example of neckpinching for Ricci flow on $S^{n+1}$"
+  year: 2004
+  where: Mathematical Research Letters 11, 493-518
+  url: https://doi.org/10.4310/MRL.2004.v11.n4.a8
+
+# Three-manifolds
+thurston-1982:
+  authors: W. P. Thurston
+  title: Three dimensional manifolds, Kleinian groups and hyperbolic geometry
+  year: 1982
+  where: Bulletin of the American Mathematical Society 6, 357-381
+  url: https://doi.org/10.1090/S0273-0979-1982-15003-0
+
+scott-1983:
+  authors: P. Scott
+  title: The geometries of 3-manifolds
+  year: 1983
+  where: Bulletin of the London Mathematical Society 15, 401-487
+  url: https://doi.org/10.1112/blms/15.5.401
+
+milnor-1962:
+  authors: J. Milnor
+  title: A unique decomposition theorem for 3-manifolds
+  year: 1962
+  where: American Journal of Mathematics 84, 1-7
+  url: https://doi.org/10.2307/2372800
+
+moise-1977:
+  authors: E. E. Moise
+  title: Geometric Topology in Dimensions 2 and 3
+  year: 1977
+  where: "Springer, Graduate Texts in Mathematics 47"
+
+# Other dimensions
+smale-1961:
+  authors: S. Smale
+  title: Generalized Poincare's conjecture in dimensions greater than four
+  year: 1961
+  where: Annals of Mathematics 74, 391-406
+  url: https://doi.org/10.2307/1970239
+
+stallings-1960:
+  authors: J. R. Stallings
+  title: Polyhedral homotopy-spheres
+  year: 1960
+  where: Bulletin of the American Mathematical Society 66, 485-488
+  url: https://doi.org/10.1090/S0002-9904-1960-10511-3
+
+freedman-1982:
+  authors: M. H. Freedman
+  title: The topology of four-dimensional manifolds
+  year: 1982
+  where: Journal of Differential Geometry 17, 357-453
+  url: https://doi.org/10.4310/jdg/1214437136
+
+milnor-1956:
+  authors: J. Milnor
+  title: On manifolds homeomorphic to the 7-sphere
+  year: 1956
+  where: Annals of Mathematics 64, 399-405
+  url: https://doi.org/10.2307/1969983
+
+kervaire-milnor:
+  authors: M. A. Kervaire and J. Milnor
+  title: "Groups of homotopy spheres: I"
+  year: 1963
+  where: Annals of Mathematics 77, 504-537
+  url: https://doi.org/10.2307/1970128
+
+wang-xu:
+  authors: G. Wang and Z. Xu
+  title: The triviality of the 61-stem in the stable homotopy groups of spheres
+  year: 2017
+  where: Annals of Mathematics 186, 501-580
+  url: https://doi.org/10.4007/annals.2017.186.2.3
+
+# December 2026, OpenAI family 381
+openai-381-scope:
+  authors: OpenAI
+  title: "Family 381, the smooth four-dimensional Poincare conjecture: result summary and formalization scope"
+  year: 2026
+  where: "OpenAI Math Release, 4 December 2026, summary and scope file, read 2026-12-22"
+
+openai-khovanov:
+  authors: OpenAI
+  title: Exotic four-spheres detected by Khovanov homology
+  year: 2026
+  where: "OpenAI Math Release preprint, 4 December 2026, paper README read 2026-12-22"
+  url: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf
+
+openai-yamabe:
+  authors: OpenAI
+  title: The exact Yamabe invariant of an exotic four-sphere
+  year: 2026
+  where: "OpenAI Math Release preprint, 4 December 2026, paper README read 2026-12-22"
+  url: https://github.com/openai/math/blob/main/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf
+
+openai-monopole:
+  authors: OpenAI
+  title: Polynomial monopole degrees and infinitely many exotic four-spheres
+  year: 2026
+  where: "OpenAI Math Release preprint, 4 December 2026, paper README read 2026-12-22"
+  url: https://github.com/openai/math/blob/main/preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/paper.pdf
+
+openai-monoid:
+  authors: OpenAI
+  title: The connected-sum monoid of smooth homotopy four-spheres
+  year: 2026
+  where: "OpenAI Math Release preprint, 4 December 2026, paper README read 2026-12-22"
+  url: https://github.com/openai/math/blob/main/preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/paper.pdf

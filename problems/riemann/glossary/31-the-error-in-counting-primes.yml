@@ -1,0 +1,14 @@
+- term: "von Mangoldt function"
+  pattern: "von Mangoldt function"
+  definition: "The function that is log p at every power of a prime p and 0 at all other positive integers."
+  anchor: d-rh2-psi
+
+- term: "Chebyshev's count"
+  pattern: "Chebyshev's (?:count|function)"
+  definition: "The sum psi(x) of the von Mangoldt function over all n up to x. It counts prime powers with weight log p and is close to x."
+  anchor: d-rh2-psi
+
+- term: "prime number theorem"
+  pattern: "prime number theorem"
+  definition: "The theorem that psi(x)/x tends to 1, so that primes near x have density about 1/log x."
+  anchor: t-rh2-pnt

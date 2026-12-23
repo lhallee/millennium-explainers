@@ -1,0 +1,16 @@
+- term: "global function field"
+  pattern: "[Gg]lobal function fields?"
+  definition: "The field of rational functions on a smooth projective curve over a finite field. It behaves in many ways like the rational numbers."
+  anchor: d-ff-field
+- term: "Picard number"
+  pattern: "Picard numbers?"
+  definition: "The number of independent curves on a surface, counted up to numerical equivalence."
+  anchor: d-ff-picard
+- term: "Brauer group"
+  pattern: "Brauer groups?"
+  definition: "The group of families of matrix algebras on a space, up to those that come from a vector bundle. For an elliptic surface with a section it is the Tate-Shafarevich group."
+  anchor: d-ff-picard
+- term: "rank fraction"
+  pattern: "[Rr]ank fractions?"
+  definition: "The rank of a square matrix divided by its size. It multiplies under tensor products."
+  anchor: p-ff-amplify

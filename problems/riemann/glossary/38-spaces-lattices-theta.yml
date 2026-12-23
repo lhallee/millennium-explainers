@@ -1,0 +1,24 @@
+- term: CM field
+  pattern: "CM fields?"
+  definition: A totally imaginary quadratic extension of a totally real number field, such as $E = K(\zeta_{q_1})$, equipped with a canonical complex conjugation that commutes with every embedding into $\CC$.
+  anchor: tsp-hermitian
+- term: totally definite
+  pattern: "(?:totally )?definite hermitian space"
+  definition: A hermitian vector space over a CM field whose form is strictly positive at every complex embedding, making its real unitary group compact.
+  anchor: d-rh2-definite
+- term: lattice genus
+  pattern: "lattice genu(?:s|ses)"
+  definition: The collection of all lattices inside a hermitian space that are locally isometric at every finite prime (though not necessarily globally isometric).
+  anchor: tsp-classes
+- term: algebraic modular form
+  pattern: "algebraic modular forms?"
+  definition: On a definite unitary group, a finite tuple of vectors (one per lattice class in a genus) that is equivariant under each lattice's finite stabilizer group.
+  anchor: tsp-classes
+- term: theta lift
+  pattern: "theta lifts?"
+  definition: An operator mapping algebraic modular forms on $\UU(X)$ to forms on $\UU(Y)$ via a finite matrix whose entries are derivatives of theta series on the tensor-product lattices $\Lambda_i \otimes \Lambda'_j$.
+  anchor: d-rh2-theta-lift
+- term: Chowla-Selberg period
+  pattern: "Chowla-Selberg period"
+  definition: The universal transcendental number $\Omega = e^{\gamma_E - \Re(L'/L)(1, \chi_K)} \cdot 2\pi / \mathrm{rd}_E$ attached to a CM field; dividing theta derivatives by powers of it makes them algebraic.
+  anchor: t-rh2-algebraic

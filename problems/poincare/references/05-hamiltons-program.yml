@@ -1,0 +1,21 @@
+# References first used in chapter 5.
+# Bibliographic details and url of chow-1991 and chen-lu-tian checked by search on 2026-12-22.
+chow-1991:
+  authors: B. Chow
+  title: The Ricci flow on the 2-sphere
+  year: 1991
+  where: Journal of Differential Geometry 33, 325-334
+  url: https://doi.org/10.4310/jdg/1214446319
+
+chen-lu-tian:
+  authors: X. Chen, P. Lu, and G. Tian
+  title: A note on uniformization of Riemann surfaces by Ricci flow
+  year: 2006
+  where: Proceedings of the American Mathematical Society 134, 3391-3393
+  url: https://doi.org/10.1090/S0002-9939-06-08360-2
+
+hamilton-compactness:
+  authors: R. S. Hamilton
+  title: A compactness property for solutions of the Ricci flow
+  year: 1995
+  where: American Journal of Mathematics 117, 545-572

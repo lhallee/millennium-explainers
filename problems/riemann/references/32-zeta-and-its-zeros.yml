@@ -1,0 +1,29 @@
+euler1737:
+  authors: "L. Euler"
+  title: "Variae observationes circa series infinitas"
+  year: "1744 (presented 1737)"
+  where: "Commentarii academiae scientiarum Petropolitanae 9, pp. 160-188"
+
+riemann1859:
+  authors: "B. Riemann"
+  title: "Ueber die Anzahl der Primzahlen unter einer gegebenen Grösse"
+  year: 1859
+  where: "Monatsberichte der Königlichen Preussischen Akademie der Wissenschaften zu Berlin, pp. 671-680"
+
+titchmarsh:
+  authors: "E. C. Titchmarsh, revised by D. R. Heath-Brown"
+  title: "The Theory of the Riemann Zeta-function"
+  year: 1986
+  where: "Oxford University Press, 2nd edition"
+
+platt2021-3e12:
+  authors: "D. J. Platt and T. S. Trudgian"
+  title: "The Riemann hypothesis is true up to 3·10^12"
+  year: 2021
+  where: "Bulletin of the London Mathematical Society 53, pp. 792-797"
+
+vonmangoldt1895-formula:
+  authors: "H. von Mangoldt"
+  title: "Zu Riemanns Abhandlung \"Ueber die Anzahl der Primzahlen unter einer gegebenen Grösse\""
+  year: 1895
+  where: "Journal für die reine und angewandte Mathematik 114, pp. 255-305"

@@ -1,0 +1,18 @@
+gross-wilczek-1973:
+  authors: D. J. Gross and F. Wilczek
+  title: Ultraviolet behavior of non-abelian gauge theories
+  year: 1973
+  where: Phys. Rev. Lett. 30, 1343-1346
+
+politzer-1973:
+  authors: H. D. Politzer
+  title: "Reliable perturbative results for strong interactions?"
+  year: 1973
+  where: Phys. Rev. Lett. 30, 1346-1349
+
+ymg-assessment-1:
+  authors: Yang-Mills group
+  title: Validation of the OpenAI Yang-Mills construction
+  year: 2026
+  where: "Release of 2026-11-10, 35 pages, prepared by M. R. Douglas, A. Jaffe, R. Nissim, and F. Rajasekaran, and approved by the group"
+  url: https://github.com/yang-mills-group/YM

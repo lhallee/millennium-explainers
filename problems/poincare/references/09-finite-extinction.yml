@@ -1,0 +1,13 @@
+# References first used in chapter 9.
+
+morrey-1948:
+  authors: C. B. Morrey
+  title: The problem of Plateau on a Riemannian manifold
+  year: 1948
+  where: Annals of Mathematics 49, 807-851
+
+gage-hamilton:
+  authors: M. Gage and R. S. Hamilton
+  title: The heat equation shrinking convex plane curves
+  year: 1986
+  where: Journal of Differential Geometry 23, 69-96

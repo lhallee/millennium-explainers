@@ -1,0 +1,11 @@
+landau1905:
+  authors: "E. Landau"
+  title: "Über einen Satz von Tschebyschef"
+  year: 1905
+  where: "Mathematische Annalen 61, pp. 527-550"
+
+montgomeryvaughan:
+  authors: "H. L. Montgomery and R. C. Vaughan"
+  title: "Multiplicative Number Theory I: Classical Theory"
+  year: 2007
+  where: "Cambridge University Press"

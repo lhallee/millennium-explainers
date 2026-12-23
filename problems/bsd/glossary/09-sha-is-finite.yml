@@ -1,0 +1,12 @@
+- term: "increment"
+  pattern: "[Ii]ncrements?"
+  definition: "The gain in the pairing with a mean flag when one more digit is revealed. It is written delta_e."
+  anchor: d-sf-increment
+- term: "packing"
+  pattern: "[Pp]acking"
+  definition: "A bound on how many flags can keep a distance from each other. It is a pigeonhole principle for a metric space."
+  anchor: sf-upper
+- term: "Brauer-Manin set"
+  pattern: "Brauer-Manin set"
+  definition: "The adelic points on which the local invariants of every Brauer class add up to zero. Rational points lie in it."
+  anchor: c-sf-brauer

@@ -1,0 +1,29 @@
+- term: vorticity
+  pattern: "vorticity"
+  definition: 'The curl of the velocity, $\omega=\curl u$. Its direction is the local axis of rotation and its length is twice the local rate of rotation.'
+  anchor: d-vort-vorticity
+
+- term: rate of strain
+  pattern: "rate of strain|strain rate"
+  definition: 'The symmetric part $D$ of the velocity gradient. It stretches fluid along some axes and squeezes it along others, with total rate zero.'
+  anchor: vort-curl
+
+- term: vortex stretching
+  pattern: "vortex stretching"
+  definition: 'The term $(\omega\cdot\nabla)u$ of the vorticity equation, which amplifies rotation about an axis that the flow is lengthening. It vanishes in two dimensions.'
+  anchor: vort-equation
+
+- term: Biot-Savart law
+  pattern: "Biot-Savart"
+  definition: The integral formula that recovers a decaying divergence-free velocity from its vorticity.
+  anchor: vort-curl
+
+- term: circulation
+  pattern: "circulation"
+  definition: The integral of vorticity across a section of a tube, equal to the integral of the velocity around it. For the strained tube it stays fixed while the tube thins.
+  anchor: vort-tube
+
+- term: Beale-Kato-Majda criterion
+  pattern: "Beale-Kato-Majda"
+  definition: 'The theorem that a smooth unforced Euler flow can end at a finite time $T_*$ only if $\int_0^{T_*}\norm{\omega}_{L^\infty}\,\dd t=\infty$.'
+  anchor: t-vort-bkm
